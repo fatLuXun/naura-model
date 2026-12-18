@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="author" content="黄耀锋">
+<title>北方华创 DEMAX SN302P｜12英寸立式 PEALD 三维学习模型｜黄耀锋</title>
+<style>
+:root{--ink:#eaf3f7;--muted:#8ea6b5;--blue:#39b9e5;--panel:rgba(13,29,42,.94);--line:rgba(127,170,193,.25)}
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#e9eff3;font-family:"Segoe UI","Microsoft YaHei",Arial,sans-serif;color:var(--ink)}#scene{position:fixed;inset:0;display:block;touch-action:none;outline:none}.panel{position:fixed;z-index:10;border:1px solid var(--line);border-radius:15px;background:var(--panel);box-shadow:0 16px 44px rgba(3,15,25,.26);backdrop-filter:blur(14px)}.controls{top:18px;left:18px;width:306px;max-height:calc(100vh - 76px);overflow:auto;padding:18px}.info{top:18px;right:18px;width:360px;max-height:calc(100vh - 76px);overflow:auto;padding:19px}.eyebrow{margin:0 0 5px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:1.7px}h1{font-size:19px;line-height:1.3;margin:0}h2{font-size:20px;margin:3px 28px 3px 0}.subtitle,.author{color:var(--muted);font-size:11px;line-height:1.55}.subtitle{margin:7px 0}.author{margin:4px 0 12px}.dimension{display:flex;justify-content:space-between;padding:9px 10px;margin:10px 0 12px;border:1px solid #28546a;border-radius:8px;background:#112f42;font-size:11px}.dimension strong{color:#7edcf3}.section-title{display:flex;align-items:center;gap:8px;margin:14px 0 8px;color:#9db4c2;font-size:10px;font-weight:700;letter-spacing:.8px}.section-title:after{content:"";height:1px;flex:1;background:var(--line)}button,select{font:inherit;font-size:11px}button{appearance:none;border:1px solid #375165;border-radius:7px;background:#1b3548;color:#d2e4ed;min-height:34px;padding:7px 8px;cursor:pointer}button:hover{border-color:#4db9dc;background:#24485d}button.active{border-color:#45c2e8;background:#14546c;color:#effcff}button.primary{background:#007f9f;border-color:#2babcf}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.slider{width:100%;accent-color:#21a9d2}.slider-label{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;margin:8px 0 3px}select{width:100%;padding:8px;border:1px solid #385468;border-radius:7px;background:#142f41;color:#d9e8ef}.part-list{display:grid;gap:6px}.part-button{display:flex;align-items:center;width:100%;min-height:32px;padding:7px 10px;text-align:left}.part-button:before{content:"";width:6px;height:6px;margin-right:9px;border:1px solid #7294a8;border-radius:50%}.part-button.selected{border-color:#4db9dc;background:#173f50;color:#8ee2f5}.part-button.selected:before{background:#48c4e5;border-color:#48c4e5}.note{color:#718d9e;font-size:9px;line-height:1.65;margin-top:12px}.close{position:absolute;right:10px;top:9px;width:28px;min-height:28px;padding:0;border:0;background:transparent;font-size:22px}.en{color:#64cce9;font-size:11px;margin:0 20px 12px 0}.block{padding:10px 0;border-top:1px solid var(--line)}.block h3{margin:0 0 5px;color:#8fbbcc;font-size:10px}.block p,.block li{color:#c5d7e0;font-size:11px;line-height:1.7}.block p{margin:0}.block ul{margin:0;padding-left:17px}.badge{display:inline-block;padding:2px 5px;border:1px solid #3e657a;border-radius:4px;color:#9ed9e9;font-size:8px}.info{top:auto;bottom:18px;right:18px;width:360px;max-height:42vh;overflow:auto;padding:19px}.simulation{position:fixed;z-index:11;right:18px;top:18px;bottom:auto;width:360px;max-height:52vh;overflow:auto;padding:14px}.sim-head{display:flex;justify-content:space-between;align-items:center}.sim-head h2{font-size:14px;margin:0}.status-pill{padding:4px 7px;border:1px solid #486577;border-radius:12px;color:#a7bac5;font-size:8px;font-weight:700}.status-pill.run{border-color:#329e75;color:#77e0b0}.status-pill.warn{border-color:#b48b3d;color:#f0c86e}.status-pill.alarm{border-color:#b74c53;color:#ff9298}.stage{margin:9px 0;padding:9px;border-left:3px solid #38a8ce;background:#112d3f}.stage small{color:#7998a9;font-size:8px}.stage strong{display:block;margin-top:3px;font-size:13px}.stage span{display:block;margin-top:3px;color:#78b9cf;font-size:8px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.stat{padding:6px;border:1px solid #2a485a;border-radius:6px;background:#102b3c}.stat small{display:block;color:#7896a7;font-size:7px}.stat strong{display:block;margin-top:3px;font-size:11px;color:#e0edf3}#tempChart{width:100%;height:76px;display:block;margin-top:7px;border:1px solid #29495b;border-radius:6px;background:#0c2230}.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0}.time-item{padding:5px 2px;border:1px solid #2c4757;border-radius:4px;color:#6f8a99;text-align:center;font-size:6px}.time-item.done{color:#8bc3d4}.time-item.active{border-color:#3eb47f;background:#164c3a;color:#baf0d3}.sim-controls{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.sim-controls button{min-height:29px;padding:4px 2px;font-size:8px}.sim-controls .start{border-color:#329c70;background:#175c40}.sim-controls .alarm{border-color:#a47b35;color:#f1ca78}.sim-controls .emo{border-color:#a8484e;background:#622a2e;color:#ffd2d5}.sim-note{color:#678797;font-size:8px;line-height:1.5;margin:7px 0 0}.speed-row{display:flex;align-items:center;gap:8px;margin-top:6px;color:#8da6b4;font-size:9px}.speed-row select{width:90px;padding:4px}.mobile-title .status-pill{font-size:8px}.mobile-title,.mobile-toolbar{display:none}.footer{position:fixed;z-index:8;left:50%;bottom:14px;transform:translateX(-50%);padding:7px 13px;border:1px solid #ffffffaa;border-radius:18px;background:#f7fafbd9;color:#4d697b;font-size:10px;white-space:nowrap}.part-label{position:fixed;z-index:5;pointer-events:none;transform:translate(-50%,-50%);padding:4px 7px;border:1px solid #ffffffb0;border-radius:5px;background:#132d3de8;color:#eefaff;font-size:9px;white-space:nowrap}.part-label.selected{background:#007e9f}.part-label:after{content:"";position:absolute;left:50%;top:100%;height:11px;width:1px;background:#235a71}#loading{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;background:#edf3f6;color:#294b60;transition:opacity .3s}#loading.done{opacity:0;pointer-events:none}.spinner{width:32px;height:32px;border:3px solid #c5d9e2;border-top-color:#0088b2;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}#loading p{margin:14px 0 4px;font-size:14px}#loading small{font-size:10px;color:#6b8796}
+.demo-block{margin-top:9px;padding-top:8px;border-top:1px solid var(--line)}.demo-block>summary{color:#9fc5d4;font-size:10px;font-weight:700;cursor:pointer;list-style:none}.demo-block>summary::-webkit-details-marker{display:none}.demo-block>summary:before{content:"▸";display:inline-block;margin-right:6px;color:#52c5e5;transition:transform .15s}.demo-block[open]>summary:before{transform:rotate(90deg)}.demo-caption{margin:5px 0 7px;color:#708e9e;font-size:8px;line-height:1.5}.signal-selects{display:grid;grid-template-columns:1.55fr .75fr;gap:5px}.signal-selects label{min-width:0;color:#7898a9;font-size:8px}.signal-selects select{min-height:29px;margin-top:3px;padding:4px;font-size:8px}.signal-preview{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:7px}.signal-chip{display:flex;min-width:0;min-height:43px;padding:5px 2px;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:7px;line-height:1.25}.signal-chip i{width:11px;height:11px;border-radius:50%;background:var(--lamp);box-shadow:0 0 9px var(--lamp);opacity:.14}.signal-chip.green{--lamp:#43e39b}.signal-chip.amber{--lamp:#f0bd4e}.signal-chip.red{--lamp:#ff5d65}.signal-chip.blue{--lamp:#42bffa}.signal-chip span{white-space:nowrap}.signal-readout{display:flex;justify-content:space-between;gap:5px;margin-top:5px;color:#7293a4;font-size:8px}.signal-readout strong{overflow:hidden;color:#a9d9e7;font-weight:600;text-overflow:ellipsis;white-space:nowrap}.io-stage{margin:7px 0 5px;padding:7px 8px;border-left:3px solid #2e9fd0;border-radius:3px;background:#102c3e}.io-stage strong{display:block;color:#cceef7;font-size:11px}.io-stage span{display:block;margin-top:3px;color:#7da9b9;font-size:8px;line-height:1.45}.io-controls{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.io-controls button{min-height:30px;padding:4px 2px;font-size:8px}.io-controls .load{border-color:#2c9c78;background:#175b45}.io-controls .unload{border-color:#318bab;color:#bcecff}.io-progress-row{display:grid;grid-template-columns:1fr 35px;align-items:center;gap:7px;margin-top:7px}.io-progress-row input{width:100%;height:12px;margin:0;accent-color:#35bce8;cursor:pointer}.io-progress-row output{color:#9fdff1;font-size:9px;text-align:right}.io-timeline{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:6px}.io-step{padding:4px 1px;border:1px solid #2b4859;border-radius:4px;color:#668694;font-size:6px;line-height:1.3;text-align:center}.io-step.done{border-color:#2e6e87;color:#9ac4d2}.io-step.active{border-color:#38b9e5;background:#123f55;color:#d0f3ff}.io-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:6px 0}.io-count{padding:6px 8px;border:1px solid #2c5266;border-radius:5px;background:#102b3c}.io-count small{display:block;color:#799cad;font-size:7px}.io-count strong{display:block;margin-top:2px;color:#cdeef7;font-size:12px;font-variant-numeric:tabular-nums}.transfer-progress-line{display:flex;justify-content:space-between;margin:4px 0;color:#7298aa;font-size:8px}.transfer-progress-line output{color:#6fd5f0;font-variant-numeric:tabular-nums}.alarm-banner{margin-top:7px;padding:7px;border:1px solid #a7474d;border-radius:5px;background:#6e272d55;color:#ffc3c7;font-size:8px;line-height:1.5}
+@media(max-width:760px){.mobile-title{position:fixed;z-index:30;top:calc(7px + env(safe-area-inset-top));left:8px;right:8px;display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#0e1e2be8}.mobile-title strong{font-size:12px}.mobile-title small{display:block;color:#82a0b1;font-size:8px;margin-top:2px}.mobile-toolbar{position:fixed;z-index:45;left:50%;bottom:calc(7px + env(safe-area-inset-bottom));transform:translateX(-50%);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;width:min(370px,calc(100vw - 16px));padding:5px;border:1px solid var(--line);border-radius:12px;background:#0d1d29ed}.controls,.info,.simulation{top:auto;left:8px;right:8px;bottom:calc(57px + env(safe-area-inset-bottom));width:auto;max-height:43vh;padding:14px;z-index:40}.controls>.eyebrow,.controls>h1,.controls>.subtitle,.controls>.author{display:none}.footer{display:none}.part-label{font-size:8px;padding:3px 5px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="scene" aria-label="北方华创 DEMAX SN302P 三维交互模型"></canvas>
+<div class="mobile-title"><div><strong>DEMAX SN302P · 三维模型</strong><small>12 英寸立式 PEALD · 建模：黄耀锋</small></div><span id="mobileStatus" class="status-pill">POWER OFF</span></div>
+<aside class="panel controls" id="controlPanel">
+<p class="eyebrow">NAURA · 300 mm VERTICAL PEALD</p><h1>DEMAX SN302P</h1><p class="subtitle">12 英寸立式氮化硅原子层沉积炉 · 三维学习模型</p><p class="author">建模 / Modeling：黄耀锋</p>
+<div class="dimension"><span>估算宽 × 深 × 高</span><strong>1.00 × 3.20 × 2.90 m</strong></div>
+<div class="section-title">模型操作</div><div class="grid"><button id="explodeBtn" class="primary">爆炸视图</button><button id="sectionBtn">透明剖视</button><button id="rotateBtn">自动旋转：关</button><button id="labelsBtn" class="active">部件标签：开</button></div>
+<label class="slider-label"><span>爆炸程度</span><output id="explodeOut">0%</output></label><input id="explodeSlider" class="slider" type="range" min="0" max="100" value="0">
+<div class="section-title">核心部件快速选择</div>
+<div class="part-list"><button class="part-button" data-part="overview">整机概览</button><button class="part-button" data-part="efem">前装载模块 EFEM</button><button class="part-button" data-part="mainFurnace">中段主炉体</button><button class="part-button" data-part="sideDoor">侧面检修门</button><button class="part-button" data-part="roof">顶部排风与滤网</button><button class="part-button" data-part="base">底座支撑</button></div>
+<div class="section-title">教学组件 / COMPONENTS</div><select id="componentSelect"><option value="">选择教学组件查看说明…</option></select>
+<p class="note">参照参考图与 Rev B 六面矢量设计图重建；纯几何与高分辨率 Canvas 文字，不使用照片贴片。外形、尺寸和接口为教学估算，不是原厂制造图或操作规程。</p>
+</aside>
+<aside class="panel info" id="infoCard"><button id="closeInfo" class="close">×</button><p class="eyebrow">COMPONENT GUIDE</p><h2 id="partName">整机概览</h2><p class="en" id="partEn">NAURA DEMAX SN302P · 12 inch Vertical PEALD SiN Furnace</p><div class="block"><h3>所在位置 / LOCATION</h3><p id="partLocation">前装载段—中段主炉体—后段厂务柜，三段底边对齐。</p></div><div class="block"><h3>结构与功能 / FUNCTION</h3><p id="partFunction">官网资料：面向 12 英寸硅晶圆的 SiN 侧壁 ALD，支持等离子体增强或纯热 ALD、全自动运行与原位自清洗；具备先进射频控制、高精度温场/气流场/微环境控制、颗粒控制、面内膜厚凹凸分布调控，以及碳/硼掺杂和氢处理能力。本页用于认识外形、物流方向与主要厂务接口，支持透明剖视、爆炸视图和部件点选。</p></div><div class="block"><h3>点检关注 / CHECKS</h3><ul id="partChecks"><li>确认前装载段高度约为中段一半，左右侧面长度一致。</li><li>背面识别两处大型排风、气源、PCW/真空和主电源区域。</li></ul></div><div class="block"><h3>说明 / EVIDENCE</h3><p id="partEvidence">A：官网公开的工艺能力；B：参考图可观察结构；C：行业通用原理；D：本页演示模拟。尺寸、接口和内部几何不代表原厂制造参数或操作规程。</p></div></aside>
+<aside class="panel simulation" id="simulationPanel">
+<div class="sim-head"><h2>操作教学模拟 <span class="badge">DEMO</span></h2><span id="statusPill" class="status-pill">POWER OFF</span></div>
+<div class="stage"><small>当前阶段 / CURRENT STAGE</small><strong id="stageName">POWER OFF · 未启动</strong><span id="stageDetail">仅作结构与工艺原理演示，不连接真实设备。</span></div>
+<div class="stats"><div class="stat"><small>实际温度 · D</small><strong id="actualTemp">25.0 °C</strong></div><div class="stat"><small>目标温度 · D</small><strong id="targetTemp">25 °C</strong></div><div class="stat"><small>演示时间</small><strong id="elapsedTime">00:00</strong></div><div class="stat"><small>低位晶舟装载 · D</small><strong id="waferCount">0</strong></div><div class="stat"><small>晶舟位置 · D</small><strong id="boatPosition">低位装载区</strong></div><div class="stat"><small>RF / GAS · D</small><strong id="gasState">OFF</strong></div></div>
+<canvas id="tempChart" width="720" height="180"></canvas><div id="timeline" class="timeline"></div>
+<div class="sim-controls"><button id="startSim" class="start">START 开始</button><button id="pauseSim">PAUSE 暂停</button><button id="stopSim">STOP 普通停止</button><button id="resetSim">RESET 复位</button><button id="alarmSim" class="alarm">ALARM 报警</button><button id="emoSim" class="emo">EMO 紧急状态</button></div>
+<div class="speed-row"><span>演示速度</span><select id="simSpeed"><option value="1">1×</option><option value="4" selected>4×</option><option value="8">8×</option></select><span>600°C 仅为演示设定</span></div>
+<details class="demo-block" open><summary>信号灯工作亮灯状态 / SIGNAL · D</summary>
+<p class="demo-caption">AUTO 随工艺与物流联动；手动情景只改灯光，不改变工艺或物流状态。点击四色卡或模型上的任意灯段，查看点检与处置。</p>
+<div class="signal-selects"><label>灯态情景<select id="signalScenario"><option value="auto">AUTO · 随演示联动</option><option value="idle">绿色 · IDLE 待机</option><option value="run">绿色 · RUN 运行</option><option value="maint">黄色 · MAINT 维护</option><option value="hold">黄色 · HOLD 暂停</option><option value="warning">黄色 · WARNING 预警</option><option value="alarm">红色 · ALARM 报警</option><option value="emo">红色 · EMO 急停</option><option value="purge">蓝色 · PURGE 吹扫</option><option value="transfer">蓝色 · TRANSFER 传输</option><option value="comm">蓝色 · COMM 通讯</option></select></label><label>亮灯模式<select id="signalMode"><option value="steady">常亮</option><option value="flash">闪烁</option><option value="off">熄灭</option></select></label></div>
+<div class="signal-preview"><button class="signal-chip green" data-signal-info="green" title="查看绿色灯点检与处置"><i id="greenDot"></i><span>绿 IDLE/RUN</span></button><button class="signal-chip amber" data-signal-info="amber" title="查看黄色灯点检与处置"><i id="amberDot"></i><span>黄 MAINT/HOLD</span></button><button class="signal-chip red" data-signal-info="red" title="查看红色灯点检与处置"><i id="redDot"></i><span>红 ALARM/EMO</span></button><button class="signal-chip blue" data-signal-info="blue" title="查看蓝色灯点检与处置"><i id="blueDot"></i><span>蓝 PURGE/XFER</span></button></div>
+<div class="signal-readout"><span>塔灯 + 双侧 LED + HMI 点 + 面板灯</span><strong id="signalText">OFF</strong></div>
+</details>
+<details class="demo-block" open><summary>晶圆出入库演示 / FOUP + EFEM · D</summary>
+<p class="demo-caption">20 片简化演示：低位晶舟水平装片，装满后整舟垂直升炉；出片完全逆序。透明剖析与爆炸视图均只由各自按钮控制。</p>
+<div class="io-stage"><strong id="ioStageName">READY · 低位空舟 / FOUP 待对接</strong><span id="ioStageDetail">点击“进片”播放，或点击“步进”逐阶段观察。</span></div>
+<div class="io-counts"><div class="io-count"><small>FOUP 剩余 / REMAIN</small><strong id="foupRemaining">20 / 20 片</strong></div><div class="io-count"><small>低位晶舟 / BOAT</small><strong id="furnaceLoaded">0 / 20 片</strong></div><div class="io-count"><small>机械臂在途 / IN TRANSIT</small><strong id="inTransitCount">0 片</strong></div></div><div class="transfer-progress-line"><span>共享 transferProgress · D</span><output id="transferProgressText">0.000</output></div>
+<div class="io-controls"><button id="ioLoad" class="load">进片 LOAD</button><button id="ioUnload" class="unload">出片 UNLOAD</button><button id="ioPause">暂停 PAUSE</button><button id="ioStep">步进 STEP</button></div>
+<div class="io-progress-row"><input id="ioProgress" type="range" min="0" max="1000" value="0" step="1" aria-label="晶圆出入库进度，可拖动定位"><output id="ioProgressText">0%</output></div><div id="ioTimeline" class="io-timeline" aria-label="晶圆出入库七阶段"></div>
+<p class="demo-caption">步进沿当前方向走到下一节点；拖动进度条可暂停定位。计数与 FOUP/晶舟槽位共用 transferProgress；20 片仅为教学容量。</p>
+</details>
+<div id="simAlarmBanner" class="alarm-banner" role="status" hidden></div>
+<p class="sim-note">D：时序、温度、晶圆路径、塔灯和按钮行为均为教学模拟，不是 NAURA 原厂配方、报警代码、PLC 信号或操作规程。普通 STOP 不等于急停；EMO 后只能 RESET 恢复网页工艺演示；出入库与灯光手动演示可独立操作。</p>
+</aside>
+<nav class="mobile-toolbar"><button id="mobileModel">模型控制</button><button id="mobileProcess">工艺模拟</button><button id="mobileInfo">部件说明</button><button id="mobileClose">收起面板</button></nav>
+<div id="labels"></div><div class="footer"><b>拖动</b> 旋转　<b>滚轮</b> 缩放　<b>右键</b> 平移　<b>单击</b> 部件查看说明</div>
+<div id="loading"><div class="spinner"></div><p>正在加载 Three.js 与三维模型…</p><small>首次打开需联网访问 jsDelivr CDN</small></div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+
+const W=1.0,D=3.2,H=2.9,SCALE=W/1.0;
+// 全部物流关键尺寸以米为基准、共用 SCALE；300 mm 晶圆半径严格为 0.15 m。
+const WAFER_RADIUS=.15*SCALE,WAFER_DIAMETER=2*WAFER_RADIUS,FOUP_SLOT_COUNT=20;
+const FOUP_OUTER_WIDTH=.40*SCALE,FOUP_DEPTH=.38*SCALE,LOADPORT_NET_WIDTH=.40*SCALE,LOADPORT_NET_HEIGHT=.36*SCALE;
+const BOAT_RADIUS=.19*SCALE,END_EFFECTOR_SPAN=.32*SCALE,BOAT_LOW=.18*SCALE,BOAT_TRAVEL=1.10*SCALE,TUBE_BOTTOM=1.28*SCALE;
+const FOUP_WAFER_Y0=.925*SCALE,FOUP_WAFER_PITCH=.014*SCALE,BOAT_WAFER_Y0=.16*SCALE,BOAT_WAFER_PITCH=.044*SCALE;
+let transferProgress=0,inTransitCount=0;
+const canvas=document.getElementById('scene');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xeaf0f4);scene.fog=new THREE.Fog(0xeaf0f4,12,28);
+const camera=new THREE.PerspectiveCamera(37,innerWidth/innerHeight,.02,70);const initialScale=innerWidth<=760?1.50:1;camera.position.set(4.8*initialScale,1.42+(3.5-1.42)*initialScale,5.7*initialScale);
+const controls=new OrbitControls(camera,canvas);controls.target.set(0,1.42,0);controls.enableDamping=true;controls.dampingFactor=.075;controls.minDistance=1.1;controls.maxDistance=15;controls.maxPolarAngle=Math.PI*.94;controls.addEventListener('start',()=>{cameraMove=false});
+const pmrem=new THREE.PMREMGenerator(renderer);const room=new RoomEnvironment();scene.environment=pmrem.fromScene(room,.04).texture;room.dispose();pmrem.dispose();
+scene.add(new THREE.HemisphereLight(0xf7fbff,0x7a8992,1.75));
+const key=new THREE.DirectionalLight(0xffffff,3.0);key.position.set(4,6,5);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.camera.left=-5;key.shadow.camera.right=5;key.shadow.camera.top=5;key.shadow.camera.bottom=-4;key.shadow.normalBias=.02;scene.add(key);
+const fill=new THREE.DirectionalLight(0xd9f1ff,1.3);fill.position.set(-4,3,1);scene.add(fill);const rearLight=new THREE.DirectionalLight(0xffffff,1.15);rearLight.position.set(0,4,-5);scene.add(rearLight);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(35,35),new THREE.MeshStandardMaterial({color:0xdde6ea,roughness:.92}));ground.rotation.x=-Math.PI/2;ground.position.y=-.025;ground.receiveShadow=true;scene.add(ground);
+const grid=new THREE.GridHelper(16,32,0x91a9b6,0xbccbd2);grid.position.y=-.014;grid.material.transparent=true;grid.material.opacity=.25;scene.add(grid);
+const M={
+ panel:new THREE.MeshStandardMaterial({color:0xe5ebee,metalness:.38,roughness:.4}),panel2:new THREE.MeshStandardMaterial({color:0xd2dce1,metalness:.36,roughness:.42}),edge:new THREE.MeshStandardMaterial({color:0x82939e,metalness:.68,roughness:.28}),steel:new THREE.MeshStandardMaterial({color:0xb2c0c7,metalness:.82,roughness:.22}),dark:new THREE.MeshStandardMaterial({color:0x2b3740,metalness:.3,roughness:.38}),black:new THREE.MeshStandardMaterial({color:0x11191e,roughness:.6}),blue:new THREE.MeshStandardMaterial({color:0x087fb2,metalness:.3,roughness:.32}),navy:new THREE.MeshStandardMaterial({color:0x174f80,metalness:.35,roughness:.3}),glass:new THREE.MeshPhysicalMaterial({color:0x25414e,transparent:true,opacity:.68,roughness:.12,transmission:.12,depthWrite:false}),foup:new THREE.MeshPhysicalMaterial({color:0xa86142,transparent:true,opacity:.78,roughness:.28,transmission:.08}),red:new THREE.MeshStandardMaterial({color:0xd33c43,roughness:.3}),yellow:new THREE.MeshStandardMaterial({color:0xf0d247,roughness:.4}),green:new THREE.MeshStandardMaterial({color:0x28b47d,emissive:0x0b6b48,emissiveIntensity:.35}),amber:new THREE.MeshStandardMaterial({color:0xe6a63b,emissive:0x8b4c08,emissiveIntensity:.22}),cyan:new THREE.MeshStandardMaterial({color:0x29c7cf,emissive:0x0b777d,emissiveIntensity:.25}),quartz:new THREE.MeshPhysicalMaterial({color:0xb8e2ea,transparent:true,opacity:.28,transmission:.5,roughness:.08,depthWrite:false,side:THREE.DoubleSide}),heater:new THREE.MeshStandardMaterial({color:0x80786d,metalness:.72,roughness:.34,side:THREE.DoubleSide}),wafer:new THREE.MeshStandardMaterial({color:0x34576d,metalness:.8,roughness:.22}),copper:new THREE.MeshStandardMaterial({color:0xb47a45,metalness:.75,roughness:.28})};
+const signalColors={green:0x35c98a,amber:0xf0b53f,red:0xe14b52,blue:0x329fe0};
+const signalDark={green:0x164d39,amber:0x5b4219,red:0x5a2026,blue:0x123f5a};
+const signalMaterials={};for(const [name,color] of Object.entries(signalColors))signalMaterials[name]=new THREE.MeshStandardMaterial({color:signalDark[name],emissive:color,emissiveIntensity:.02,roughness:.28});
+const hmiScreenMaterials=[],hmiAlertOverlays=[],emoMaterials=[];
+const modelRoot=new THREE.Group();modelRoot.name='DEMAX_SN302P';scene.add(modelRoot);
+const modules=[];const parts={};const shellMeshes=[];const labels=[];let selected=null,cutawayEnabled=false,explodeTarget=0,explode=0,cameraMove=false;
+function module(name,offset){const g=new THREE.Group();g.name=name;modelRoot.add(g);modules.push({g,origin:g.position.clone(),offset:new THREE.Vector3(...offset)});return g}
+const base=module('Base',[0,0,0]),front=module('Front_EFEM',[0,.08,.75]),main=module('Main_Furnace',[0,.08,0]),leftSide=module('Left_Doors',[-1.20,.04,0]),rightSide=module('Right_Doors',[1.20,.04,0]),rear=module('Rear_Facilities',[0,.03,-.95]),roof=module('Roof',[0,1.0,0]),internal=module('Internal',[0,0,0]);
+function box(parent,size,pos,mat=M.panel,name='',part=null){const m=new THREE.Mesh(new THREE.BoxGeometry(...size),mat);m.position.set(...pos);m.castShadow=true;m.receiveShadow=true;m.name=name;parent.add(m);if(part)m.userData.part=part;return m}
+function cyl(parent,r,len,pos,mat=M.steel,axis='y',seg=32,open=false,part=null){const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,seg,1,open),mat);m.position.set(...pos);if(axis==='z')m.rotation.x=Math.PI/2;if(axis==='x')m.rotation.z=Math.PI/2;m.castShadow=true;m.receiveShadow=true;parent.add(m);if(part)m.userData.part=part;return m}
+function torus(parent,r,t,pos,mat=M.steel,axis='z',part=null){const m=new THREE.Mesh(new THREE.TorusGeometry(r,t,10,48),mat);m.position.set(...pos);if(axis==='y')m.rotation.x=Math.PI/2;if(axis==='x')m.rotation.y=Math.PI/2;parent.add(m);if(part)m.userData.part=part;return m}
+function pipe(parent,points,r=.018,mat=M.steel,part=null){const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));const m=new THREE.Mesh(new THREE.TubeGeometry(curve,36,r,10,false),mat);m.castShadow=true;parent.add(m);if(part)m.userData.part=part;return m}
+function groupPart(g,id){g.traverse(o=>{if(o.isMesh&&!o.userData.part)o.userData.part=id});if(!parts[id])parts[id]=[];parts[id].push(g)}
+function shell(g){g.traverse(o=>{if(o.isMesh)shellMeshes.push(o)})}
+function texture(text,{w=1024,h=256,bg=null,color='#18303e',size=100,sub='',subColor=null}={}){const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');if(bg){x.fillStyle=bg;x.fillRect(0,0,w,h)}x.textAlign='center';x.textBaseline='middle';x.fillStyle=color;let s=size;do{x.font=`700 ${s}px "Microsoft YaHei","Segoe UI",Arial`;s-=2}while(x.measureText(text).width>w*.92&&s>20);x.fillText(text,w/2,h*(sub?.36:.52));if(sub){x.fillStyle=subColor||color;x.font=`500 ${Math.max(22,size*.34)}px "Microsoft YaHei",Arial`;x.fillText(sub,w/2,h*.76)}const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());return t}
+function textPlane(parent,text,w,h,pos,opt={}){const mat=new THREE.MeshBasicMaterial({map:texture(text,opt),transparent:true,side:THREE.DoubleSide,toneMapped:false,depthWrite:false});const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),mat);m.position.set(...pos);const rot=opt.rot||[0,0,0];m.rotation.set(...rot);if(opt.part)m.userData.part=opt.part;parent.add(m);return m}
+function addLabel(parent,id,text,pos){const el=document.createElement('div');el.className='part-label';el.textContent=text;document.getElementById('labels').appendChild(el);const a=new THREE.Object3D();a.position.set(...pos);parent.add(a);labels.push({id,el,a,p:new THREE.Vector3()})}
+function screw(parent,x,y,z,axis='z'){return cyl(parent,.009,.009,[x,y,z],M.steel,axis,12)}
+function louver(parent,center,w,h,vertical=false,part=null){const [x,y,z]=center;box(parent,[w,h,.016],[x,y,z],M.panel2,'',part);for(let i=0;i<7;i++)box(parent,[w*.88,.008,.012],[x,y-h*.38+i*h*.125,z+.012],M.edge,'',part)}
+function flange(parent,pos,r=.11,closed=false,part='furnaceExhaust'){const [x,y,z]=pos;cyl(parent,r+.018,.025,[x,y,z],M.steel,'z',48,false,part);cyl(parent,r,.03,[x,y,z-.014],M.edge,'z',48,false,part);cyl(parent,r-.016,.012,[x,y,z-.034],closed?M.panel2:M.black,'z',48,false,part);torus(parent,r-.006,.008,[x,y,z-.043],M.steel,'z',part);for(let a=0;a<360;a+=45){const q=a*Math.PI/180;screw(parent,x+Math.cos(q)*(r+.006),y+Math.sin(q)*(r+.006),z-.046)}}
+function connector(parent,pos,blue=false,part='gasInlet'){const [x,y,z]=pos;cyl(parent,.032,.027,[x,y,z],M.steel,'z',24,false,part);cyl(parent,.021,.032,[x,y,z-.018],blue?M.blue:M.dark,'z',24,false,part);cyl(parent,.010,.035,[x,y,z-.03],M.black,'z',16,false,part)}
+function foot(parent,x,z){cyl(parent,.045,.08,[x,.06,z],M.dark,'y',24);cyl(parent,.065,.018,[x,.015,z],M.black,'y',24)}
+// 底座与框架
+box(base,[1.06,.12,3.24],[0,.11,0],M.dark,'Heavy base','base');box(base,[1.02,.035,3.20],[0,.185,0],M.steel,'Base plate','base');
+for(const x of[-.39,.39])for(const z of[-1.42,1.42])foot(base,x,z);for(const x of[-.30,.30])box(base,[.055,.07,2.8],[x,.075,0],M.steel,'Base rail','base');
+for(const z of[-.65,.65])box(base,[.42,.07,.30],[0,.065,z],M.black,'Forklift channel','base');groupPart(base,'base');
+// 前段：下柜 + 真实内凹装载腔 + 上凸 HMI，不用实心方盒假装凹腔
+box(front,[1.0,.82,.60],[0,.49,1.30],M.panel,'EFEM lower cabinet','efem');
+for(const x of[-.47,.47])box(front,[.06,.58,.63],[x,1.19,1.285],M.panel,'Load recess side post · continuous to furnace side','loadPort');
+box(front,[.505,.58,.035],[-.2175,1.19,1.175],M.panel2,'Load recess back wall left','loadPort');box(front,[.035,.58,.035],[.4525,1.19,1.175],M.panel2,'Load recess back wall right','loadPort');
+box(front,[LOADPORT_NET_WIDTH,.11,.035],[.235,1.425,1.175],M.panel2,'Transfer aperture lintel','loadPort');box(front,[LOADPORT_NET_WIDTH,.11,.035],[.235,.955,1.175],M.panel2,'Transfer aperture sill','loadPort');
+box(front,[.82,.04,.44],[0,.90,1.38],M.steel,'Load recess floor','loadPort');
+box(front,[1.0,.06,.60],[0,1.48,1.30],M.panel2,'Load recess ceiling','efem');
+// 上凸控制舱与前段机身连续，双屏嵌在舱体正面而不是架在顶盖上
+box(front,[1.0,.37,.50],[0,1.665,1.25],M.panel,'Integrated front HMI housing','efem');
+// 连接 HMI 主舱与前凸显示控制台，消除显示屏后方的侧向空缺。
+box(front,[1.0,.37,.18],[0,1.665,1.535],M.panel,'HMI console rear enclosure','efem');
+box(front,[1.02,.04,.60],[0,1.87,1.30],M.panel2,'Front HMI housing roof','efem');
+const innerTransferDoor=box(front,[.38,.34,.018],[.235,1.19,1.199],M.dark,'Rear transfer channel','loadPort');
+const innerTransferSlot=box(front,[.032,.32,.022],[.235,1.19,1.215],M.black,'Transfer door slot','loadPort');
+// 正面 HMI 控制台（1.48–1.85 m，向前凸出）
+const hmiStart=front.children.length;
+box(front,[1.0,.37,.11],[0,1.665,1.625],M.dark,'Dual HMI console','hmi');
+for(const sx of[-.235,.235]){
+ const right=sx>0;box(front,[.35,.285,.018],[sx,1.475,1.688],right?M.steel:M.black,'Display bezel','hmi');
+ const screenMat=new THREE.MeshStandardMaterial({color:0xeef4f1,roughness:.25,emissive:0x000000});hmiScreenMaterials.push(screenMat);box(front,[.295,.225,.010],[sx,1.475,1.702],screenMat,'White display','hmi');
+ for(let j=0;j<4;j++){const name=['green','amber','red','blue'][j];box(front,[.022,.012,.012],[sx-.068+j*.045,1.625,1.693],signalMaterials[name],'HMI top status point',`signal_${name}`)}
+ textPlane(front,right?'STATUS':'SYSTEM',.12,.025,[sx,1.615,1.706],{w:512,h:96,color:'#b9d5df',size:45,part:'hmi'});box(front,[.12,.008,.006],[sx-.06,1.535,1.710],M.cyan,'Screen UI','hmi');
+ const alarm=textPlane(front,'ALARM · CHECK',.25,.075,[sx,1.475,1.716],{w:768,h:192,bg:'#8b252c',color:'#fff2f2',size:60,part:'hmi'});const emo=textPlane(front,'EMO · ACTIVE',.25,.075,[sx,1.475,1.717],{w:768,h:192,bg:'#b31320',color:'#ffffff',size:64,part:'hmi'});alarm.visible=emo.visible=false;hmiAlertOverlays.push({alarm,emo});
+}
+for(const [y,mat,id] of [[1.52,M.red,'EMO'],[1.425,M.blue,'SELECT']]){let buttonMat=mat;if(id==='EMO'){buttonMat=M.red.clone();emoMaterials.push(buttonMat)}cyl(front,.039,.022,[0,y,1.71],M.yellow,'z',32,false,'hmi');cyl(front,.025,.027,[0,y,1.728],buttonMat,'z',32,false,'hmi')}
+for(let i=0;i<4;i++)box(front,[.021,.021,.012],[0,1.35-i*.018,1.705],[M.green,M.cyan,M.panel,M.panel][i],'Square HMI key','hmi');box(front,[.23,.025,.012],[.235,1.295,1.704],M.black,'HMI slot','hmi');
+// 双装载位：组件置于 0.43 m 深凹腔内部
+const loadStart=front.children.length;
+// 双 Load Port 框架真实留空：净宽 0.40 m、净高 0.36 m，300 mm 晶圆每侧余量 0.05 m。
+for(const x of[-.235,.235]){
+ for(const side of[-1,1])box(front,[.03,.42,.04],[x+side*.215,1.055,1.65],M.panel2,'Load bay vertical frame','loadPort');
+ for(const side of[-1,1])box(front,[.46,.03,.04],[x,1.055+side*.195,1.65],M.panel2,'Load bay horizontal frame','loadPort');
+ box(front,[.46,.035,.48],[x,.855,1.78],M.steel,'Load shelf','loadPort');
+}
+box(front,[.40,.34,.025],[-.235,1.055,1.679],M.steel,'Left load door','loadPort');box(front,[.048,.19,.028],[-.43,1.055,1.70],M.dark,'Load door latch','loadPort');
+// FOUP 外宽 0.40 m、深 0.38 m，内部容纳 Ø0.30 m 晶圆与 20 个槽位。
+const demoFoup=new THREE.Group();demoFoup.name='Animated 300 mm FOUP · 20 slots';front.add(demoFoup);
+const foupInnerDoor=box(demoFoup,[.34*SCALE,.32*SCALE,.012*SCALE],[.235*SCALE,1.07*SCALE,1.555*SCALE],M.glass,'Equipment-side FOUP interface door','foupDoor');
+for(const x of[.035,.435])box(demoFoup,[.02,.38,FOUP_DEPTH],[x,1.07,1.745],M.black,'FOUP side wall','foup');
+for(const y of[.88,1.26])box(demoFoup,[FOUP_OUTER_WIDTH,.025,FOUP_DEPTH],[.235,y,1.745],M.black,'FOUP top bottom','foup');
+const foupWaferMeshes=[];for(let i=0;i<FOUP_SLOT_COUNT;i++)foupWaferMeshes.push(cyl(demoFoup,WAFER_RADIUS,.003*SCALE,[.235,FOUP_WAFER_Y0+i*FOUP_WAFER_PITCH,1.745],M.copper,'y',64,false,'foup'));
+const foupDoorPivot=new THREE.Group();foupDoorPivot.position.set(.435,0,1.935);demoFoup.add(foupDoorPivot);box(foupDoorPivot,[.36,.32,.006],[-.20,1.07,0],M.glass,'FOUP permanently closed exterior front','foupDoor');
+box(demoFoup,[.12,.03,.04],[.235,1.285,1.75],M.dark,'FOUP handle','foup');box(demoFoup,[.11,.026,.008],[.235,.88,1.945],M.panel,'FOUP label','foup');
+const foupPickAnchor=new THREE.Object3D();foupPickAnchor.position.set(.235,FOUP_WAFER_Y0+(FOUP_SLOT_COUNT-1)*FOUP_WAFER_PITCH,1.745);demoFoup.add(foupPickAnchor);
+const foupLockMaterial=new THREE.MeshStandardMaterial({color:0x34444d,emissive:0x35c98a,emissiveIntensity:0,metalness:.55,roughness:.3});
+const foupLocks=[box(front,[.04,.035,.06],[.015,.875,1.64],foupLockMaterial,'Left FOUP lock','foup'),box(front,[.04,.035,.06],[.455,.875,1.64],foupLockMaterial,'Right FOUP lock','foup')];
+// 原始外观不添加 FOUP 外部底板或额外载台平板。
+cyl(front,.12,.008,[-.235,.88,1.70],M.steel,'y',48,false,'loadPort');torus(front,.10,.008,[-.235,.887,1.70],M.edge,'y','loadPort');
+for(const m of front.children.slice(hmiStart+1,loadStart))m.position.y+=.19;
+for(const m of front.children.slice(loadStart)){m.position.y+=.15;m.position.z-=.30}
+const demoFoupHome=demoFoup.position.clone(),innerTransferDoorHome=innerTransferDoor.position.clone(),innerTransferSlotHome=innerTransferSlot.position.clone();
+// 凹腔左右立柱的四色联动 LED 灯条，每个灯段都可单独点选。
+for(const x of[-.465,.465]){
+ box(front,[.014,.44,.018],[x,1.19,1.615],M.dark,'Safety light curtain','loadPort');
+ for(let i=0;i<4;i++){const name=['blue','green','amber','red'][i];for(let j=0;j<3;j++)cyl(front,.0045,.007,[x,.99+(i*3+j)*.033,1.628],signalMaterials[name],'z',10,false,`signal_${name}`)}
+ textPlane(front,'⚠',.055,.055,[x,.945,1.635],{w:128,h:128,color:'#c29b00',size:88,part:'loadPort'});
+}
+// 下部维护门与左侧四灯
+box(front,[.96,.66,.025],[0,.49,1.622],M.panel,'Lower front service door','efem');box(front,[.18,.66,.03],[-.41,.49,1.641],M.dark,'Left electrical strip','statusLights');box(front,[.79,.018,.018],[.095,.805,1.65],M.navy,'Blue front trim','efem');box(front,[.018,.62,.018],[.475,.49,1.65],M.navy,'Blue vertical trim','efem');
+for(let i=0;i<4;i++){const y=.715-i*.052,name=['green','amber','red','blue'][i];box(front,[.064,.043,.012],[-.41,y,1.664],M.steel,'Square status light bezel','statusLights');box(front,[.045,.014,.009],[-.41,y+.006,1.674],signalMaterials[name],'Square status light',`signal_${name}`);for(let j=0;j<2;j++)box(front,[.038,.003,.006],[-.41,y-.012-j*.007,1.674],M.dark,'Status micro label','statusLights')}
+cyl(front,.032,.022,[-.25,.655,1.669],M.steel,'z',32,false,'efem');cyl(front,.022,.028,[-.25,.655,1.686],M.panel,'z',32,false,'efem');box(front,[.012,.045,.014],[-.25,.655,1.708],M.dark,'Rotary switch','efem');box(front,[.085,.13,.035],[-.25,.36,1.67],M.black,'Lower door handle','efem');
+for(let i=0;i<3;i++)textPlane(front,'⚠',.055,.05,[-.18+i*.07,.75,1.666],{w:128,h:128,color:'#d2a800',size:92,part:'efem'});box(front,[.035,.035,.016],[.23,.75,1.666],M.blue,'Blue square button','efem');connector(front,[.31,.75,1.67],false,'efem');connector(front,[.38,.75,1.67],false,'efem');box(front,[.09,.024,.015],[.43,.75,1.667],M.steel,'USB','efem');textPlane(front,'DEMAX',.14,.07,[.36,.665,1.668],{w:512,h:192,bg:'#e5ebed',color:'#526773',size:58,part:'efem'});
+// 中段高柜与正面标识
+// 主柜由薄壁板围合，前侧中央保留真实传输门洞，避免晶圆穿过实心箱体。
+const mainRearWall=box(main,[1.0,2.74,.035],[0,1.45,-.9825],M.panel,'Main furnace rear wall','mainFurnace');
+box(leftSide,[.025*SCALE,2.74*SCALE,2.0*SCALE],[-.4875*SCALE,1.45*SCALE,0],M.panel,'Full left furnace wall','sideDoor');box(rightSide,[.025*SCALE,2.74*SCALE,2.0*SCALE],[.4875*SCALE,1.45*SCALE,0],M.panel,'Full right furnace wall','sideDoor');
+box(main,[.535,2.74,.035],[-.2325,1.45,.9825],M.panel,'Main furnace front left panel','mainFurnace');box(main,[.065,2.74,.035],[.4675,1.45,.9825],M.panel,'Main furnace front right panel','mainFurnace');
+box(main,[LOADPORT_NET_WIDTH,.93,.035],[.235,.545,.9825],M.panel,'Main furnace front lower panel','mainFurnace');box(main,[LOADPORT_NET_WIDTH,1.45,.035],[.235,2.095,.9825],M.panel,'Main furnace front upper panel','mainFurnace');
+box(roof,[1.02*SCALE,.08*SCALE,2.02*SCALE],[0,2.86*SCALE,0],M.panel2,'Main roof cap · separates with top module','roof');
+box(main,[.96,1.20,.025],[0,2.20,1.015],M.panel,'Upper front cover','mainFurnace');box(main,[.98,.025,.018],[0,2.36,1.038],M.navy,'NAURA blue band','mainFurnace');textPlane(main,'NAURA',.48,.16,[0,2.63,1.048],{w:1024,h:256,color:'#007eb6',size:142,part:'mainFurnace'});textPlane(main,'北方华创',.28,.075,[0,2.515,1.049],{w:768,h:192,color:'#354852',size:82,part:'mainFurnace'});textPlane(main,'DEMAX SN302P',.30,.045,[0,2.43,1.049],{w:768,h:128,color:'#6f8189',size:52,part:'mainFurnace'});
+// 主炉前饰面与 EFEM 作为整体前移，爆炸时露出低位装舟区。
+const frontFascia=new THREE.Group();frontFascia.name='Front furnace fascia';front.add(frontFascia);for(const o of[...main.children])if(o!==mainRearWall)frontFascia.add(o);
+// 塔灯安装在前段 HMI 顶面，带实体底座，不悬空
+box(front,[.075,.06,.075],[.35,1.88,1.62],M.panel2,'Tower mounting foot','tower');
+cyl(front,.012,.36,[.35,2.03,1.62],M.steel,'y',20,false,'tower');
+const towerColors=signalColors,towerMaterials=signalMaterials;
+const towerMeshes={};
+const towerOrder=['blue','green','amber','red'];
+for(let i=0;i<towerOrder.length;i++){
+ const name=towerOrder[i];towerMeshes[name]=cyl(front,.035,.045,[.35,2.20+i*.045,1.62],signalMaterials[name],'y',32,false,`signal_${name}`);
+}
+// 侧面独立检修门，爆炸时向左右分离
+for(const [g,side] of [[leftSide,-1],[rightSide,1]]){
+ for(const z of[-.49,.49]){box(g,[.028,2.22,.98],[side*.512,1.31,z],M.panel,'Main service door','sideDoor');for(const zz of[z-.40,z+.40])for(const y of[.28,2.34])screw(g,side*.532,y,zz,'x');box(g,[.035,.15,.035],[side*.54,1.22,z+.34],M.dark,'Side door handle','sideDoor');box(g,[.018,.24,.56],[side*.533,.51,z],M.panel2,'Lower side louver','sideDoor');for(let i=0;i<8;i++)box(g,[.012,.009,.51],[side*.545,.43+i*.022,z],M.edge,'Louver blade','sideDoor')}
+ // 前段低柜侧门与蓝色条
+ box(g,[.025,1.0,.42],[side*.512,.70,1.30],M.panel2,'EFEM side door','sideDoor');box(g,[.014,.74,.025],[side*.53,.55,1.075],M.navy,'EFEM side blue strip','sideDoor');box(g,[.035,.14,.035],[side*.54,.70,1.37],M.dark,'EFEM side handle','sideDoor');
+}
+// 后段厂务柜与侧面
+box(rear,[1.0,2.74,.60],[0,1.45,-1.30],M.panel2,'Rear facilities cabinet','rear');box(rear,[1.02,.08,.62],[0,2.86,-1.30],M.panel,'Rear roof','rear');
+for(const side of[-1,1]){box(rear,[.028,2.42,.44],[side*.512,1.41,-1.30],M.panel,'Rear side service door','sideDoor');box(rear,[.035,.15,.035],[side*.54,1.22,-1.12],M.dark,'Rear side handle','sideDoor');textPlane(rear,'NAURA',.30,.09,[side*.529,1.63,-1.30],{w:768,h:192,color:'#007eb6',size:100,rot:[0,side*Math.PI/2,0],part:'sideDoor'});textPlane(rear,'北方华创',.18,.05,[side*.530,1.57,-1.30],{w:512,h:128,color:'#3c515c',size:62,rot:[0,side*Math.PI/2,0],part:'sideDoor'})}
+// 背面面板与两大排风
+box(rear,[.92,.26,.025],[0,2.67,-1.617],M.panel,'Rear upper blank cover','rear');box(rear,[.90,.50,.028],[0,2.28,-1.625],M.panel,'Upper exhaust service panel','furnaceExhaust');
+for(const y of[2.22,2.38])connector(rear,[.32,y,-1.65],true,'furnaceExhaust');flange(rear,[0,2.30,-1.66],.12,false,'furnaceExhaust');textPlane(rear,'FURNACE EXHAUST',.35,.045,[0,2.45,-1.684],{w:1024,h:128,color:'#1c303b',size:62,rot:[0,Math.PI,0],part:'furnaceExhaust'});textPlane(rear,'⚠',.09,.08,[-.32,2.37,-1.68],{w:256,h:256,color:'#c29b00',size:150,rot:[0,Math.PI,0],part:'furnaceExhaust'});textPlane(rear,'CAUTION',.14,.16,[-.32,2.20,-1.68],{w:512,h:512,bg:'#222d33',color:'#f1d54f',size:72,rot:[0,Math.PI,0],part:'furnaceExhaust'});
+// GAS INLET 六路
+box(rear,[.90,.47,.028],[0,1.785,-1.625],M.panel,'Gas inlet panel','gasInlet');textPlane(rear,'GAS INLET',.28,.05,[0,1.975,-1.68],{w:768,h:128,color:'#1e3039',size:72,rot:[0,Math.PI,0],part:'gasInlet'});const gases=['N₂','O₂','Ar','H₂','CDA','N₂'];for(let i=0;i<6;i++){const x=.37-i*.148;connector(rear,[x,1.76,-1.66],false,'gasInlet');textPlane(rear,gases[i],.09,.04,[x,1.88,-1.684],{w:256,h:128,color:'#1d303a',size:66,rot:[0,Math.PI,0],part:'gasInlet'});textPlane(rear,`G${i+1}`,.07,.03,[x,1.665,-1.684],{w:256,h:128,color:'#647780',size:56,rot:[0,Math.PI,0],part:'gasInlet'});box(rear,[.035,.014,.025],[x,1.825,-1.68],i>2?M.dark:M.steel,'Gas manual handle','gasInlet')}
+// PCW / PUMP 五路
+box(rear,[.90,.39,.028],[0,1.345,-1.625],M.panel,'PCW pump panel','pcwPump');textPlane(rear,'PCW / PUMP',.32,.05,[0,1.495,-1.68],{w:768,h:128,color:'#1e3039',size:68,rot:[0,Math.PI,0],part:'pcwPump'});const pcw=[['PCW','IN'],['PCW','OUT'],['DRAIN','DRAIN'],['PUMP','VAC'],['N₂','PURGE']];for(let i=0;i<5;i++){const x=.36-i*.18;connector(rear,[x,1.31,-1.66],false,'pcwPump');textPlane(rear,pcw[i][0],.12,.03,[x,1.415,-1.684],{w:384,h:96,color:'#667a84',size:46,rot:[0,Math.PI,0],part:'pcwPump'});textPlane(rear,pcw[i][1],.12,.035,[x,1.225,-1.684],{w:384,h:128,color:'#20343e',size:54,rot:[0,Math.PI,0],part:'pcwPump'})}
+// 下部 EXHAUST
+box(rear,[.90,.39,.028],[0,.945,-1.625],M.panel,'Lower exhaust panel','gasUnitExhaust');textPlane(rear,'EXHAUST',.25,.05,[0,1.095,-1.68],{w:768,h:128,color:'#1e3039',size:70,rot:[0,Math.PI,0],part:'gasUnitExhaust'});flange(rear,[0,.935,-1.66],.115,false,'gasUnitExhaust');textPlane(rear,'⚠  CAUTION',.22,.06,[.27,.82,-1.684],{w:768,h:192,color:'#9b7c00',size:60,rot:[0,Math.PI,0],part:'gasUnitExhaust'});
+// 主电源与后 EMO
+box(rear,[.90,.58,.028],[0,.45,-1.625],M.panel,'Main power panel','mainPower');textPlane(rear,'MAIN POWER',.28,.05,[0,.655,-1.68],{w:768,h:128,color:'#1e3039',size:70,rot:[0,Math.PI,0],part:'mainPower'});box(rear,[.20,.26,.055],[0,.43,-1.68],M.black,'Main breaker','mainPower');box(rear,[.13,.16,.025],[0,.46,-1.72],M.dark,'Breaker recess','mainPower');for(const x of[-.04,0,.04])box(rear,[.018,.08,.015],[x,.50,-1.74],M.steel,'Breaker contact','mainPower');box(rear,[.06,.05,.025],[0,.37,-1.74],M.black,'Breaker toggle','mainPower');connector(rear,[0,.255,-1.68],false,'mainPower');for(const x of[.28,.38]){box(rear,[.045,.14,.035],[x,.43,-1.68],M.dark,'Power supply switch','mainPower');connector(rear,[x,.28,-1.68],false,'mainPower')}textPlane(rear,'POWER SUPPLY',.23,.04,[.33,.655,-1.68],{w:768,h:128,color:'#263b45',size:54,rot:[0,Math.PI,0],part:'mainPower'});textPlane(rear,'⚡',.08,.08,[-.25,.45,-1.68],{w:256,h:256,color:'#c29b00',size:140,rot:[0,Math.PI,0],part:'mainPower'});const rearEmoMaterial=M.red.clone();emoMaterials.push(rearEmoMaterial);cyl(rear,.055,.025,[-.37,.38,-1.68],M.yellow,'z',32,false,'rearEmo');cyl(rear,.037,.032,[-.37,.38,-1.704],rearEmoMaterial,'z',32,false,'rearEmo');textPlane(rear,'EMO',.07,.025,[-.37,.38,-1.725],{w:256,h:96,color:'#ffffff',size:48,rot:[0,Math.PI,0],part:'rearEmo'});textPlane(rear,'REAR EMO',.16,.03,[-.37,.27,-1.68],{w:512,h:96,color:'#465e69',size:48,rot:[0,Math.PI,0],part:'rearEmo'});
+// 顶面：滤网、排风、后盖板
+for(const z of[-.35,.30]){box(roof,[.58,.010,.42],[0,2.895,z],M.panel2,'Roof filter frame','roof');for(let i=0;i<10;i++)box(roof,[.52,.006,.012],[0,2.899,z-.18+i*.04],M.edge,'Roof filter grille','roof')}
+cyl(roof,.13,.035,[0,2.875,-.82],M.steel,'y',48,false,'roof');cyl(roof,.105,.020,[0,2.883,-.82],M.black,'y',48,false,'roof');torus(roof,.12,.008,[0,2.895,-.82],M.steel,'y','roof');textPlane(roof,'TOP EXHAUST',.28,.045,[0,2.900,-.60],{w:768,h:128,color:'#425e6a',size:58,rot:[-Math.PI/2,0,0],part:'roof'});
+box(roof,[.84,.010,.46],[0,2.895,-1.30],M.panel,'Rear roof access cover','roof');for(const x of[-.39,.39])for(let i=0;i<8;i++)box(roof,[.08,.006,.35],[x,2.899,-1.30],M.edge,'Rear roof grille','roof');
+// 工艺管底部标高 1.28 m；低位晶舟最高点低于炉口，整舟升程 1.10 m。
+const coreZ=-.38*SCALE,tubeLength=1.42*SCALE,tubeCenter=TUBE_BOTTOM+tubeLength/2;
+cyl(internal,.36*SCALE,1.40*SCALE,[0,TUBE_BOTTOM+.70*SCALE,coreZ],M.heater,'y',64,true,'heater');for(let i=0;i<6;i++)torus(internal,.36*SCALE,.012*SCALE,[0,TUBE_BOTTOM+.12*SCALE+i*.24*SCALE,coreZ],M.copper,'y','heater');
+cyl(internal,.26*SCALE,tubeLength,[0,tubeCenter,coreZ],M.quartz,'y',64,true,'processTube');torus(internal,.27*SCALE,.025*SCALE,[0,TUBE_BOTTOM,coreZ],M.steel,'y','processTube');torus(internal,.26*SCALE,.012*SCALE,[0,TUBE_BOTTOM+tubeLength,coreZ],M.steel,'y','processTube');
+const boatGroup=new THREE.Group();boatGroup.name='Low loading boat and elevator';boatGroup.position.y=BOAT_LOW;internal.add(boatGroup);const waferMeshes=[];
+for(let i=0;i<FOUP_SLOT_COUNT;i++)waferMeshes.push(cyl(boatGroup,WAFER_RADIUS,.004*SCALE,[0,BOAT_WAFER_Y0+i*BOAT_WAFER_PITCH,coreZ],M.wafer,'y',64,false,'waferBoat'));
+for(const a of[0,120,240]){const q=a*Math.PI/180;cyl(boatGroup,.008*SCALE,.94*SCALE,[Math.cos(q)*BOAT_RADIUS,.58*SCALE,coreZ+Math.sin(q)*BOAT_RADIUS],M.quartz,'y',12,false,'waferBoat')}
+// 炉门法兰与保温筒属于 boatGroup，随整舟上升并在炉口密封。
+cyl(boatGroup,.30*SCALE,.055*SCALE,[0,0,coreZ],M.steel,'y',64,false,'boatElevator');cyl(boatGroup,.23*SCALE,.07*SCALE,[0,-.055*SCALE,coreZ],M.heater,'y',48,false,'boatElevator');box(boatGroup,[.18*SCALE,.05*SCALE,.08*SCALE],[-.25*SCALE,-.02*SCALE,coreZ],M.steel,'Elevator moving bracket','boatElevator');
+box(internal,[.05*SCALE,1.16*SCALE,.08*SCALE],[-.34*SCALE,.70*SCALE,coreZ],M.steel,'Boat elevator guide','boatElevator');
+const rfMaterials=[];for(let i=0;i<5;i++){const mat=M.copper.clone();rfMaterials.push(mat);torus(internal,.39*SCALE,.014*SCALE,[0,TUBE_BOTTOM+.14*SCALE+i*.25*SCALE,coreZ],mat,'y','rfSystem')}box(internal,[.16*SCALE,.40*SCALE,.24*SCALE],[.39*SCALE,.52*SCALE,-.35*SCALE],M.dark,'RF match box','rfSystem');pipe(internal,[[.39*SCALE,.68*SCALE,-.35*SCALE],[.39*SCALE,1.10*SCALE,-.35*SCALE],[.38*SCALE,1.35*SCALE,coreZ]],.018*SCALE,M.copper,'rfSystem');
+pipe(internal,[[.34*SCALE,.45*SCALE,coreZ],[.34*SCALE,.28*SCALE,coreZ],[.25*SCALE,.24*SCALE,-.75*SCALE],[.25*SCALE,.28*SCALE,-1.20*SCALE]],.035*SCALE,M.steel,'vacuum');cyl(internal,.12*SCALE,.32*SCALE,[.25*SCALE,.32*SCALE,-1.05*SCALE],M.dark,'z',32,false,'vacuum');for(const x of[-.36,.36,.30])pipe(internal,[[x*SCALE,.30*SCALE,-.78*SCALE],[x*SCALE,.52*SCALE,-.78*SCALE],[x*SCALE,.68*SCALE,coreZ]],.012*SCALE,M.steel,'gasInternal');
+// FOUP、低位晶舟与唯一的在途晶圆共用 transferProgress。
+const transferWafer=cyl(modelRoot,WAFER_RADIUS,.005*SCALE,[.235,1.20,1.44],M.wafer.clone(),'y',64,false,'transferWafer');transferWafer.name='Shared in-transfer 300 mm wafer';transferWafer.visible=false;const ioWafer=transferWafer;
+// XYZ 直角坐标机械手：X 横移滑座、Y 升降柱、Z 水平伸缩臂均保持固定方向。
+const transferRobot=new THREE.Group();transferRobot.name='EFEM Cartesian XYZ boat-loading robot';internal.add(transferRobot);
+for(const x of[-.22,.22])box(transferRobot,[.08*SCALE,.04*SCALE,.42*SCALE],[x*SCALE,.91*SCALE,.55*SCALE],M.edge,'EFEM transfer deck rail','transferRobot');cyl(transferRobot,.10*SCALE,.12*SCALE,[0,.97*SCALE,.62*SCALE],M.dark,'y',32,false,'transferRobot');
+box(transferRobot,[.62*SCALE,.045*SCALE,.07*SCALE],[0,1.04*SCALE,.62*SCALE],M.steel,'X axis fixed guide','transferRobot');
+const robotLinkA=box(transferRobot,[.11*SCALE,.07*SCALE,.10*SCALE],[.235*SCALE,1.04*SCALE,.62*SCALE],M.panel2,'X axis carriage','transferRobot');
+const robotYAxis=box(transferRobot,[.055*SCALE,1,.055*SCALE],[.235*SCALE,1.04*SCALE,.62*SCALE],M.steel,'Y axis lifter','transferRobot');
+const robotYCarriage=box(transferRobot,[.10*SCALE,.055*SCALE,.09*SCALE],[.235*SCALE,1.04*SCALE,.62*SCALE],M.dark,'Y axis carriage','transferRobot');
+const robotLinkB=box(transferRobot,[.06*SCALE,.035*SCALE,1],[.235*SCALE,1.04*SCALE,.62*SCALE],M.panel2,'Z axis transfer slide','transferRobot');
+const robotEffector=new THREE.Group();transferRobot.add(robotEffector);box(robotEffector,[END_EFFECTOR_SPAN,.018*SCALE,.20*SCALE],[0,0,0],M.steel,'300 mm wafer end effector','transferRobot');cyl(robotEffector,.025*SCALE,.022*SCALE,[0,.014*SCALE,0],M.dark,'y',24,false,'transferRobot');
+const ioPathPositions=new Float32Array(5*3),ioPathGeometry=new THREE.BufferGeometry();ioPathGeometry.setAttribute('position',new THREE.BufferAttribute(ioPathPositions,3));const ioPathLine=new THREE.Line(ioPathGeometry,new THREE.LineBasicMaterial({color:0x20bfe8,transparent:true,opacity:.82,depthTest:false}));ioPathLine.frustumCulled=false;ioPathLine.renderOrder=20;modelRoot.add(ioPathLine);ioPathLine.visible=false;
+const elevatorPathGeometry=new THREE.BufferGeometry();elevatorPathGeometry.setAttribute('position',new THREE.BufferAttribute(new Float32Array([0,BOAT_LOW,coreZ,0,BOAT_LOW+BOAT_TRAVEL,coreZ]),3));const elevatorPathLine=new THREE.Line(elevatorPathGeometry,new THREE.LineBasicMaterial({color:0xf0b53f,transparent:true,opacity:.9,depthTest:false}));elevatorPathLine.renderOrder=21;modelRoot.add(elevatorPathLine);elevatorPathLine.visible=false;
+// 部件标签
+addLabel(front,'hmi','双 HMI / 操作面板',[0,1.87,1.72]);addLabel(demoFoup,'foup','FOUP / 出入库演示',[.24,1.25,1.82]);addLabel(front,'statusLights','四色状态灯',[-.43,.82,1.70]);addLabel(main,'mainFurnace','主炉体',[0,2.85,1.05]);addLabel(front,'tower','四色塔灯',[.35,2.42,1.62]);addLabel(rear,'furnaceExhaust','FURNACE EXHAUST',[0,2.52,-1.70]);addLabel(rear,'gasInlet','GAS INLET',[0,2.03,-1.70]);addLabel(rear,'pcwPump','PCW / PUMP',[0,1.55,-1.70]);addLabel(rear,'gasUnitExhaust','GAS UNIT EXHAUST',[0,1.15,-1.70]);addLabel(rear,'mainPower','MAIN POWER',[0,.74,-1.70]);addLabel(roof,'roof','中段后部 TOP EXHAUST',[0,2.96,-.82]);addLabel(internal,'processTube','立式工艺管',[0,2.55,coreZ]);addLabel(internal,'transferRobot','XYZ 直角坐标机械手',[0,1.38,.58]);addLabel(boatGroup,'boatElevator','整舟升降 / 炉门法兰',[-.34,.12,coreZ]);
+// 外壳透明剖视登记
+// explodeTarget 只控制空间位移；cutawayEnabled 单独控制半透明材质与剖视射线规则。
+const enclosureParts=new Set(['efem','loadPort','mainFurnace','sideDoor','rear','roof']);
+for(const g of[front,main,leftSide,rightSide,rear,roof])g.traverse(o=>{if(o.isMesh&&enclosureParts.has(o.userData.part))shellMeshes.push(o)});const ghost=new THREE.MeshStandardMaterial({color:0x8ba5b3,transparent:true,opacity:.15,depthWrite:false,side:THREE.DoubleSide});const originals=new Map();for(const m of shellMeshes)originals.set(m,m.material);
+function applyShellState(){
+ for(const m of shellMeshes){m.visible=true;m.material=cutawayEnabled?ghost:originals.get(m)}
+ M.heater.transparent=cutawayEnabled;M.heater.opacity=cutawayEnabled?.20:1;M.heater.depthWrite=!cutawayEnabled;M.heater.needsUpdate=true;
+}
+// 组件资料
+const INFO={
+ overview:['整机概览','NAURA DEMAX SN302P · 12 inch Vertical PEALD SiN Furnace','前装载段—中段主炉体—后段厂务柜，三段底边对齐。','官网资料：面向 12 英寸硅晶圆的 SiN 侧壁 ALD，支持等离子体增强或纯热 ALD、全自动运行与原位自清洗；具备先进射频控制、高精度温场/气流场/微环境控制、颗粒控制、面内膜厚凹凸分布调控，以及碳/硼掺杂和氢处理能力。本页用于认识外形、物流方向与主要厂务接口，支持透明剖视、爆炸视图和部件点选。',['确认前装载段高度约为中段一半，左右侧面长度一致。','背面识别两处大型排风、气源、PCW/真空和主电源区域。'],'B + C + D：估算教学模型；官网工艺能力见上方 A 级说明。'],
+ efem:['前装载模块','EFEM · Recessed Loading and Raised HMI','整机最前端，深 0.60 m；下柜 0–0.90 m、内凹装载腔 0.90–1.48 m、上凸 HMI 1.48–1.85 m。','下柜、装载腔和操作台形成上凸—中内陷—下平齐结构。0.43 m 深开放式凹腔由左右立柱、后壁、底台和顶板围合。',['检查柜门、装载位、传感器和安全光幕。','不要把估算尺寸用于现场加工或改造。'],'B：外形依据参考图；尺寸为估算。'],
+ hmi:['双显示屏操作台','Dual HMI Console','前装载段顶部，左右显示屏与中央按钮。','用于展示设备操作界面和状态。左黑框/右浅框、双圆形按钮与四个小方按钮按照片建模。',['观察屏幕、按钮、指示灯和急停外观是否完好。'],'B：可观察外观；界面功能未虚构。'],
+ loadPort:['双装载位','Dual 300 mm Load Ports','HMI 下方的两个内凹装载区域；右侧门洞与 FOUP 中心对齐。','用于承载 300 mm FOUP 并进行前端取放片。门洞净宽 0.40 m、净高 0.36 m，Ø0.30 m 晶圆水平通过时两侧各有 0.05 m 余量。',['检查载台、定位、FOUP 到位和安全光幕。','确认门洞、晶圆与末端执行器之间无卡边；尺寸为教学估算。'],'B + C + D：照片外观、通用 EFEM 原理与教学尺寸链。'],
+ foup:['20 槽 300 mm FOUP','Front Opening Unified Pod · 20-slot Teaching FOUP','右侧内凹装载位；外宽 0.40 m、深 0.38 m，20 片晶圆半径均为 0.15 m。','FOUP 与低位晶舟共用 transferProgress：进片时顶槽逐片减少，出片时按原槽位映射逐片回填；面板同步显示 FOUP 剩余与晶舟装载数。',['检查盒体、前门、把手、定位销与载台接触。','观察取片期间原槽位隐藏、在途片唯一，完成后 FOUP 为空。'],'C + D：20 槽容量、外形与节拍为教学简化，不代表真实 FOUP 容量或 NAURA 原厂时序。'],
+ statusLights:['四色联动面板状态灯','Four Linked Square Status Indicators','下部左侧深灰立柱，绿、黄、红、蓝四个纵向排列的小方灯。','与塔灯、装载腔 LED 和 HMI 顶部指示点同步：绿=IDLE/RUN，黄=MAINT/HOLD/WARNING，红=ALARM/EMO，蓝=PURGE/TRANSFER/COMM。',['点击任一方灯查看该颜色的点检与处置说明。','颜色与灯义仅为本页 D 级教学映射，现场以设备配置为准。'],'B + D：位置参考，四色灯义为演示。'],
+ tower:['四色信号塔安装座','Four-color Signal Tower Mount','前段 HMI 顶面，带实体安装底座；上方四段灯可分别点选。','以蓝、绿、黄、红四段灯表现通讯/传输、正常、维护/预警、报警/急停；AUTO 随工艺与出入库状态联动。',['检查灯罩、安装杆和底座连接。','点击具体颜色灯段查看对应点检与处置。'],'B + D：外形参考，灯义与闪烁为演示。'],
+ mainFurnace:['中段主炉体','Main Vertical Furnace Cabinet','中段深 2.00 m，高约 2.90 m。','包含立式工艺管、加热器、晶舟、射频及真空等教学组件。',['检查侧门、密封、通风和上部结构。'],'B + C：外部比例与通用炉体结构。'],
+ sideDoor:['整面侧壁与检修门','Full Side Walls and Service Doors','左右两侧中段与后段，包含主炉整面侧壁，不仅是小检修门。','提供炉体、电气与厂务维护通道；爆炸视图中左右整面侧壁向外分离 1.20 m，保持原不透明材质，不开启透明剖析也能看见内部。',['检查门锁、铰链、密封与通风口。','爆炸后可直接点选露出的炉管、加热器、晶舟和机械臂。'],'B + D：参考图简化与教学爆炸位移。'],
+ roof:['整体顶盖、排风与滤网','Separating Roof, Exhaust and Filter Grilles','中段及后段顶面，包含主炉完整顶盖。','爆炸视图中整个顶部模块向上分离 1.00 m，保持原不透明材质并露出上部内部结构；顶部排风与滤网仅作外形教学。',['保持排风通畅，按现场规范检查滤网。','透明剖析由独立按钮控制，不随爆炸自动开启。'],'B + D：六视图估算结构与教学爆炸位移。'],
+ processTube:['立式工艺管','Vertical Process Tube','中段炉体中心；底部炉口标高 1.28 m，顶部约 2.70 m。','为晶圆批式处理提供受控工艺空间；晶舟从正下方炉口整体进入，底部法兰向上密封，不存在晶圆从侧壁或顶部直接飞入的路径。氮化硅沉积会在管壁与排气段积累硅化物，通常按运行周期执行 NF₃ 等离子体原位清洗，长期运行后再做开腔湿式清洁并更换密封件。',['按 SOP 记录运行周期，及时安排原位清洗。','检查炉口法兰、O-ring 密封面与石英管裂纹、白雾。','开腔前必须降温、充氮回压并确认残余气体安全；本页结构不代表原厂尺寸。'],'C + D：原位清洗周期（约 500–2000 次循环）为行业常见范围，非原厂设定。'],
+ heater:['多区加热器','Multi-zone Resistance Heater','工艺管外周。','以多段电阻加热带或加热丝分区控温，配合热电偶闭环调节，让工艺管内形成均匀温场；ALD 膜厚均匀性高度依赖温区一致性。',['检查各温区电流、绝缘与控温偏差。','检查热电偶老化、偏移与护套完整性。','高温作业按规程降温并确认温控正常后再维护。'],'C + D：多区控温是通用炉体设计，非原厂参数。'],
+ waferBoat:['低位 20 槽石英晶舟','Low-position Quartz Boat · 20 Slots','初始位于炉管正下方装载区；装满后整舟进入工艺管。','晶圆半径 0.15 m、晶舟半径 0.19 m；20 个槽位从低到高依次装入。装片期间晶舟保持低位，只有全部装完且机械臂收回后才整体升炉。',['检查晶圆间距、晶舟完整性和颗粒。','确认 FOUP 与晶舟计数之和始终为 20；出片时先降舟再抽片。'],'C + D：20 槽数量、槽距与行程均为教学演示。'],
+ boatElevator:['晶舟升降机与炉门法兰','Boat Elevator, Door Flange and Insulation','低位晶舟下方与侧面导向柱；法兰随 boatGroup 一起运动。','所有晶圆装入且机械臂收回后，升降机将整舟沿 +Y 顶升 1.10 m；底部法兰到达 1.28 m 炉口并表现密封。出片先逆序降舟，不允许带片水平抽出的同时继续降舟。',['检查导向、升降稳定性、法兰 O-ring 密封面与保温筒。','真实高温炉必须降温并按 SOP 确认安全后才能降舟开门。'],'C + D：通用立式炉机械逻辑与估算行程。'],
+ rfSystem:['射频与匹配单元','RF Power and Matching Unit','工艺管周围及下部电气区。','射频功率经匹配网络馈入工艺管，离解 NH₃ 等气体形成等离子体，实现等离子体增强沉积。阻抗失配会导致功率反射和沉积不均，因此匹配单元通常带有反射功率监测与联锁。',['检修前断电、放电并挂锁，确认射频已停。','检查匹配电容、电感、绝缘与接地。','核对反射功率、驻波和联锁状态。'],'C + D：通用射频馈入原理，不代表真实电路或功率。'],
+ vacuum:['真空与排气路径','Vacuum and Exhaust Path','工艺管下部至后段。','工艺副产物先在冷阱或捕集器中冷凝，再进入干泵前级；泵后管路通常伴热，防止 NH₄Cl 和硅粉沉积。HCl 等腐蚀性气体要求管路与密封使用耐腐蚀材质。',['检查冷阱与捕集器积料，按周期清理。','检查泵运行、油位或干泵轴承、噪声与振动。','清理沉积物按危险废物管理，尾气处理端视为腐蚀性区域。'],'C + D：抽气与捕集是通用真空设计；路径为教学示意。'],
+ furnaceExhaust:['炉体工艺排风接口','FURNACE EXHAUST · Process Exhaust','背面上部大圆形法兰。','炉体工艺主排风接口。工艺气体与吹扫气经过工艺管后进入排气管路，先通过伴热段和捕集器，再送向厂务端的洗涤或燃烧式尾气处理。PEALD 氮化硅的副产物主要是 HCl 和未反应的 NH₃、氯硅烷，遇到低温管壁会生成 NH₄Cl 盐和硅粉，因此该段管路通常加热保温并使用耐腐蚀材质。',['检查法兰密封、保温层与固定螺栓。','核对排气压差、流量和管路压降，留意沉积物堵塞。','维护前先停工艺、降温并用氮气吹扫；排气与捕集器区域按腐蚀性介质管理。'],'B + C：位置来自参考图；管路与捕集做法参考行业通用设计（SESHA 废气指南、立式炉排气专利 US6807971）。'],
+ gasInlet:['气源接口区','GAS INLET / GAS BOX','背面中上部六路接口。','各路气体分工不同：N₂ 用于吹扫和装载区保护气氛，FOUP 开门前先用氮气置换盒内空气，把氧气和湿度压下来，防止晶圆氧化和铜互连腐蚀；Ar 作惰性载气和射频工艺辅助气；H₂ 用于氢处理、掺杂和还原性场景；O₂ 用于热 ALD 或清洗辅助；CDA 驱动气动阀门；N₂ PURGE 负责设备内部管路置换。ALD 对纯度敏感，供气前常按抽真空-回填循环置换管路；氯硅烷类前驱体管线需耐腐蚀并防止水解结粉。',['检查接头、调压器、过滤器与泄漏。','核对装载区吹扫流量、氧含量和露点。','标签为教学示意，实际接气以原厂 P&ID 为准。'],'C + D：N₂ 保护气氛参考 FOUP/EFEM 氮气吹扫专利与研究；接口布置为教学示意。'],
+ pcwPump:['冷却水与泵组接口','PCW / PUMP','背面中部五路接口。','PCW 把各发热部件带走：射频电源、真空泵、高温法兰、加热器电源和控制柜都靠循环水散热，其中干泵断水会卡死，射频电源过热会降功率，所以都有流量开关联锁，水流量不足自动停机。厂务侧一般要求入口压力约 3.5–5.5 bar、回水温度受控；要求更严的回路用冷冻水（±0.5°C）控温。标识 PCW IN、PCW OUT、DRAIN、VAC、PURGE，区分供水、回水、排水、真空和吹扫支路。',['检查进出水压差、流量开关和回水温度。','检查干泵轴承、油位、异响与振动。','装机验收做 24 小时保压试验，日常关注水质电导率。'],'C + D：压力、流量与联锁要求参考半导体设备二次配工程通用验收指南；接口布置为教学示意。'],
+ gasUnitExhaust:['气体单元排风接口','GAS UNIT EXHAUST · Abatement Line','背面下部大圆形深色开口。','气体分配单元、泵组及设备侧的废气排放口，与炉体工艺排风分开布置。沉积类废气和含氯清洗气通常分质收集：先经管道捕集器去除硅粉，再进湿式洗涤或燃烧-洗涤组合处理；含 HCl 的支路与含氨支路不宜混流，防止 NH₄Cl 在管内结晶堵管。',['检查法兰、伴热、管道支撑和接口密封。','检查内壁结盐、结粉与压降变化，按周期清理或切换捕集器。','清扫维护前确认管路已隔离、吹扫并挂锁，沉积物按危险废物处理。'],'C + D：分质收集、伴热与洗涤为行业通用做法（GB/T 气态流出物处理、SESHA 尾气处理指南）；接口规格为教学估算。'],
+ mainPower:['主电源与供电检修区','MAIN POWER / POWER SUPPLY','背面下部。','设备供电入口与主断路器区域，向加热、射频、泵组和控制柜分配电源。维护遵循断电、验电、挂牌、上锁流程；主断路器不等于能量隔离装置，作业前仍需按现场配电图逐点确认。',['作业前执行 LOTO，确认断电并验电。','检查端子温升、异味、绝缘与接地。','核对断路器、指示灯与配电标识是否清晰。'],'B + C + D：外观参考与通用电气安全要求。'],
+ rearEmo:['后部急停','Rear Emergency Off Button','背面右下方红色按钮与黄色底座。','用于识别后部 EMO 外观，不在本模型中连接真实设备。',['真实急停功能必须按原厂规程测试。'],'B + D：外观示意。'],
+ base:['底座与调平支撑','Base Frame and Leveling Feet','整机底部。','包含框架、纵梁、叉车通道和调平脚。',['检查水平、支脚受力和底座完整性。'],'C + D：通用结构。'],
+ signal_green:['绿色灯 · 正常待机 / 运行','GREEN · IDLE / RUN','信号塔绿色段、装载腔两侧绿色 LED、HMI 顶部绿点及左下面板绿灯。','绿色常亮表示本页处于正常待机 IDLE 或工艺运行 RUN，温场与气路无演示报警；绿灯不是安全许可，也不能替代联锁确认。',['点检：确认灯段清晰、无非预期闪烁，并核对 HMI 当前阶段。','处置：正常监控即可；若实际工艺数据异常，不能仅凭绿灯继续运行。'],'D：本页教学灯义；真实设备以原厂灯态表和现场 SOP 为准。'],
+ signal_amber:['黄色灯 · 维护 / 暂停 / 预警','YELLOW · MAINT / HOLD / WARNING','信号塔黄色段、装载腔两侧黄色 LED、HMI 顶部黄点及左下面板黄灯。','黄色表示 MAINT 维护准备、HOLD 暂停或 WARNING 非阻断预警，例如温场/气路波动、PM 准备；AUTO 下工艺暂停或普通停止显示黄色。',['点检：查看 HMI 的阶段、温度趋势与预警来源，确认是维护、暂停还是预警。','处置：记录并按授权流程确认预警；若发展为阻断故障，按现场报警流程处理，不要强行跳过联锁。'],'D：颜色、情景和处置提示为通用教学说明，不是 NAURA 报警代码。'],
+ signal_red:['红色灯 · 报警 / 急停','RED · ALARM / EMO','信号塔红色段、装载腔两侧红色 LED、HMI 顶部红点及左下面板红灯。','红色表示 ALARM 异常联锁或 EMO 急停警示；本页同步红色 HMI 提示并高亮前/后红蘑菇头。AUTO 下红色闪烁。',['点检：先区分普通 ALARM 与 EMO，查看 HMI 报警信息并确认人员、设备和环境状态。','处置：真实 EMO 仅用于紧急危险；网页报警用 RESET 复位。真实设备必须按现场 SOP 查明原因并由授权人员复位，禁止短接联锁。'],'D：网页联动仅为教学模拟，不连接真实急停回路。'],
+ signal_blue:['蓝色灯 · 吹扫 / 传输 / 通讯','BLUE · PURGE / TRANSFER / COMM','信号塔蓝色段、装载腔两侧蓝色 LED、HMI 顶部蓝点及左下面板蓝灯。','蓝色表示 PURGE 腔体吹扫、TRANSFER FOUP 对接/晶圆传输或 COMM 通讯；出入库运行时 AUTO 优先显示蓝色，工艺 PURGE 阶段也显示蓝色。',['点检：确认 FOUP 到位、门锁、传输路径和通讯状态，观察机械臂是否按预期运动。','处置：传输或吹扫中不要开门或进入运动区域；网页异常可暂停/步进，真机异常按现场 SOP 处理。'],'D：蓝色灯义与物流阶段为教学映射，不是原厂 PLC 信号。'],
+ foupDoor:['FOUP 固定前门与设备侧接口','Closed Exterior Front and Equipment-side Interface','可见外侧前门与面向设备侧的内部接口门。','可见 FOUP 前门在所有阶段始终保持关闭，不旋转、不打开；为表现取放片，只有设备侧接口门向上收拢。对接、锁定和退台时接口门关闭。',['点检固定前门、接口门、密封边与锁止块是否完好。','接口未开到位时不继续取片；本页接口收拢动作是教学示意，不是原厂门机构复刻。'],'C + D：外侧固定外观与通用设备侧交接原理。'],
+ transferRobot:['EFEM XYZ 直角坐标装舟机械手','EFEM Cartesian XYZ Boat-loading Robot','FOUP、传输门洞和炉管正下方低位装载区之间；透明剖析时清晰可见。','X 横移滑座、Y 升降柱和 Z 伸缩臂保持固定方向，每次只沿一个轴平移，晶圆末端始终水平。动作依次为 Z 取片、Z 退回、X 对准、Y 调槽高、Z 插片；整舟升炉由独立升降机完成。',['点检 X/Y/Z 导轨、滑座、末端执行器与晶圆水平状态。','确认接口门已收拢、晶舟处于低位且当前槽位无片，避免卡边和重复装载。'],'C + D：直角坐标轨迹为教学示意，不代表原厂机器人结构。'],
+ transferWafer:['唯一在途 300 mm 晶圆','Single In-transfer Wafer · Shared transferProgress','当前 FOUP 顶槽与当前低位晶舟槽位之间。','仅在单片取放周期内显示；原 FOUP 槽位同步隐藏，插片完成后该片计入晶舟并在下一周期前隐藏。晶舟升炉时不再显示独立在途片，20 片随整舟运动。',['观察 FOUP 剩余、晶舟装载与 transferProgress 是否一致。','暂停或拖动进度可检查取片、对准、水平插片和机械臂退回。'],'D：在途动画为当前一片的代表性可视化，所有计数由同一 transferProgress 驱动。'],
+};
+const corePartIds=['overview','efem','mainFurnace','sideDoor','roof','base'];
+const INFO_NUM={overview:'00'};let infoIndex=1;
+for(const [k,v] of Object.entries(INFO)){
+ if(k==='overview')continue;
+ INFO_NUM[k]=String(infoIndex++).padStart(2,'0');
+ if(corePartIds.includes(k))continue;
+ const o=document.createElement('option');o.value=k;o.textContent=`${INFO_NUM[k]} · ${v[0]}`;document.getElementById('componentSelect').appendChild(o);
+}
+// UI 与点选
+const raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2();let down={x:0,y:0};const helper=new THREE.Box3Helper(new THREE.Box3(),0x00b8e6);helper.visible=false;helper.material.depthTest=false;helper.material.transparent=true;helper.material.opacity=.95;helper.renderOrder=50;scene.add(helper);
+function info(id){const v=INFO[id]||INFO.overview;document.querySelector('#infoCard .eyebrow').textContent='COMPONENT GUIDE · '+(INFO_NUM[id]||'00');document.getElementById('partName').textContent=v[0];document.getElementById('partEn').textContent=v[1];document.getElementById('partLocation').textContent=v[2];document.getElementById('partFunction').textContent=v[3];const ul=document.getElementById('partChecks');ul.replaceChildren(...v[4].map(s=>{const li=document.createElement('li');li.textContent=s;return li}));document.getElementById('partEvidence').textContent=v[5];document.getElementById('componentSelect').value=id;selected=id;helper.visible=id!=='overview';labels.forEach(l=>l.el.classList.toggle('selected',l.id===id));
+if(id!=='overview'){
+ const b=new THREE.Box3();modelRoot.traverse(o=>{if(o.isMesh&&o.userData.part===id&&isWorldVisible(o))b.expandByObject(o)});
+ if(!b.isEmpty()){const c=b.getCenter(new THREE.Vector3()),s=b.getSize(new THREE.Vector3());const dir=camera.position.clone().sub(controls.target).normalize();const dist=Math.max(1.1,Math.max(s.x,s.y,s.z)*1.05+.7);cameraGoal.copy(c).addScaledVector(dir,dist);targetGoal.copy(c);cameraMove=true}
+}if(['processTube','heater','waferBoat','boatElevator','rfSystem','vacuum','transferRobot','transferWafer'].includes(id)&&!cutawayEnabled){cutawayEnabled=true;applyShellState();document.getElementById('sectionBtn').classList.add('active');document.getElementById('sectionBtn').textContent='关闭剖视'}document.querySelectorAll('.part-button').forEach(b=>b.classList.toggle('selected',b.dataset.part===id));showPanel(id==='overview'&&mobileLayout.matches?null:'info');if(id==='overview')infoCardState();}
+function infoCardState(){helper.visible=false;selected=null;labels.forEach(l=>l.el.classList.remove('selected'));document.querySelectorAll('.part-button').forEach(b=>b.classList.remove('selected'));document.getElementById('componentSelect').value=''}
+function isWorldVisible(o){for(let n=o;n;n=n.parent)if(!n.visible)return false;return true}
+function pick(e){const r=canvas.getBoundingClientRect();pointer.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);raycaster.setFromCamera(pointer,camera);const hits=raycaster.intersectObject(modelRoot,true);const h=hits.find(x=>{const o=x.object;return o.isMesh&&o.userData.part&&isWorldVisible(o)&&o.material!==ghost});return h?.object.userData.part}
+canvas.addEventListener('pointerdown',e=>down={x:e.clientX,y:e.clientY});canvas.addEventListener('pointerup',e=>{if(e.button!==0||Math.hypot(e.clientX-down.x,e.clientY-down.y)>5)return;const id=pick(e);if(id)info(id)});
+document.getElementById('componentSelect').addEventListener('change',e=>{if(e.target.value)info(e.target.value)});
+document.querySelectorAll('.part-button').forEach(b=>b.addEventListener('click',()=>info(b.dataset.part)));
+const goals={iso:{p:[4.8,3.5,5.7],t:[0,1.42,0]},front:{p:[0,1.5,6.4],t:[0,1.45,0]},back:{p:[0,1.5,-6.4],t:[0,1.45,0]},left:{p:[-6.4,1.5,0],t:[0,1.45,0]},right:{p:[6.4,1.5,0],t:[0,1.45,0]},top:{p:[0,7.4,.01],t:[0,0,0]},bottom:{p:[0,-5,.01],t:[0,0,0]}};
+let currentView='iso';
+const cameraGoal=new THREE.Vector3(),targetGoal=new THREE.Vector3();function view(name,exploded=false){currentView=name;const v=goals[name],scale=(mobileLayout.matches?1.45:1)*(name==='iso'&&exploded?1.22:1),targetY=name==='iso'&&exploded?1.58:v.t[1];cameraGoal.set(v.t[0]+(v.p[0]-v.t[0])*scale,targetY+(v.p[1]-v.t[1])*scale,v.t[2]+(v.p[2]-v.t[2])*scale);targetGoal.set(v.t[0],targetY,v.t[2]);cameraMove=true;ground.visible=!['top','bottom'].includes(name);grid.visible=ground.visible;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===name))}document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>view(b.dataset.view)));
+function setExplode(v){explodeTarget=v;document.getElementById('explodeSlider').value=Math.round(v*100);document.getElementById('explodeOut').textContent=Math.round(v*100)+'%';document.getElementById('explodeBtn').textContent=v>.01?'合并机台':'爆炸视图';applyShellState()}document.getElementById('explodeBtn').onclick=()=>{const opening=explodeTarget<=.01;setExplode(opening?1:0);if(currentView==='iso')view('iso',opening)};document.getElementById('explodeSlider').oninput=e=>setExplode(+e.target.value/100);
+function setSection(v){cutawayEnabled=Boolean(v);applyShellState();document.getElementById('sectionBtn').classList.toggle('active',cutawayEnabled);document.getElementById('sectionBtn').textContent=cutawayEnabled?'关闭剖视':'透明剖视'}
+document.getElementById('sectionBtn').onclick=()=>setSection(!cutawayEnabled);
+document.getElementById('rotateBtn').onclick=()=>{controls.autoRotate=!controls.autoRotate;document.getElementById('rotateBtn').classList.toggle('active',controls.autoRotate);document.getElementById('rotateBtn').textContent='自动旋转：'+(controls.autoRotate?'开':'关')};let labelsOn=true;document.getElementById('labelsBtn').onclick=()=>{labelsOn=!labelsOn;document.getElementById('labelsBtn').classList.toggle('active',labelsOn);document.getElementById('labelsBtn').textContent='部件标签：'+(labelsOn?'开':'关')};
+// 双端面板
+const controlPanel=document.getElementById('controlPanel'),infoCard=document.getElementById('infoCard'),simulationPanel=document.getElementById('simulationPanel'),mobileLayout=matchMedia('(max-width:760px)');let activePanel=null;
+function showPanel(p){activePanel=p;const m=mobileLayout.matches;controlPanel.hidden=m&&p!=='model';simulationPanel.hidden=m&&p!=='process';infoCard.hidden=m&&p!=='info';document.getElementById('mobileModel').classList.toggle('active',p==='model');document.getElementById('mobileProcess').classList.toggle('active',p==='process');document.getElementById('mobileInfo').classList.toggle('active',p==='info')}
+document.getElementById('mobileModel').onclick=()=>showPanel(activePanel==='model'?null:'model');document.getElementById('mobileProcess').onclick=()=>showPanel(activePanel==='process'?null:'process');document.getElementById('mobileInfo').onclick=()=>showPanel(activePanel==='info'?null:'info');document.getElementById('mobileClose').onclick=()=>showPanel(null);mobileLayout.addEventListener('change',()=>{showPanel(activePanel);view(currentView,explodeTarget>.5)});document.getElementById('closeInfo').onclick=()=>{infoCardState();if(mobileLayout.matches)showPanel(null);else infoCard.hidden=true};
+function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2))}addEventListener('resize',resize);
+// 十阶段工艺教学模拟：所有数值与动作均为 D 级演示，不代表原厂配方
+const stages=[
+ {key:'power',en:'POWER ON',zh:'上电',duration:3,note:'演示上电，不表示真实设备操作步骤。'},
+ {key:'check',en:'SELF CHECK',zh:'自检',duration:4,note:'演示状态检查与安全条件确认。'},
+ {key:'load',en:'LOAD',zh:'装载准备',duration:5,note:'FOUP 就位，准备晶圆传输。'},
+ {key:'transfer',en:'WAFER TRANSFER',zh:'晶圆传输',duration:12,note:'单片传输路径仅为教学动画。'},
+ {key:'boatLoad',en:'BOAT LOAD',zh:'晶舟入炉',duration:6,note:'晶舟与晶圆一起上升进入工艺位。'},
+ {key:'ramp',en:'RAMP UP',zh:'升温',duration:18,note:'演示升温至 600°C，非真实配方。'},
+ {key:'deposit',en:'PEALD DEPOSITION',zh:'PEALD 沉积',duration:24,note:'演示射频与供气开启，不定义真实气体配方。'},
+ {key:'purge',en:'PURGE',zh:'吹扫',duration:8,note:'演示工艺后吹扫与降温。'},
+ {key:'unload',en:'BOAT UNLOAD',zh:'晶舟出炉',duration:8,note:'整舟先垂直下降回低位，再由机械臂逐片水平抽回 FOUP。'},
+ {key:'complete',en:'COMPLETE',zh:'完成',duration:1,note:'本轮教学演示完成。'}
+];
+const sim={status:'POWER OFF',stageIndex:0,stageTime:0,elapsed:0,temp:25,target:25,speed:4,waferCount:0};
+const $=id=>document.getElementById(id);let tempHistory=[],sampleAcc=0,uiAcc=0;
+for(let i=0;i<stages.length;i++){const d=document.createElement('div');d.className='time-item';d.textContent=`${String(i+1).padStart(2,'0')} ${stages[i].en}`;$('timeline').appendChild(d)}
+function setSimWafers(n){setTransferProgress(n/FOUP_SLOT_COUNT)}
+function updateSimUI(){
+ const st=stages[sim.stageIndex];$('statusPill').textContent=sim.status;$('mobileStatus').textContent=sim.status;
+ const pillClass=['ALARM','EMERGENCY'].includes(sim.status)?'alarm':['PAUSED','STOPPED'].includes(sim.status)?'warn':['RUNNING','COMPLETE'].includes(sim.status)?'run':'';
+ $('statusPill').className='status-pill '+pillClass;$('mobileStatus').className=$('statusPill').className;
+ $('stageName').textContent=sim.status==='POWER OFF'?'POWER OFF · 未启动':`${sim.stageIndex+1} / ${stages.length} · ${st.en} · ${st.zh}`;
+ $('stageDetail').textContent=sim.status==='EMERGENCY'?'EMO DEMO：工艺时序锁定，红色灯闪烁；仅 RESET 可恢复工艺演示。':sim.status==='ALARM'?'ALARM DEMO：工艺时序暂停，目标温度回到 25°C；RESET 后重新开始。':sim.status==='PAUSED'?'PAUSED：工艺时序与温度保持，出入库演示可独立操作。':st.note;
+ $('actualTemp').textContent=sim.temp.toFixed(1)+' °C';$('targetTemp').textContent=Math.round(sim.target)+' °C';
+ const sec=Math.floor(sim.elapsed);$('elapsedTime').textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');
+ $('waferCount').textContent=transferredCount();$('boatPosition').textContent=boatPositionLabel();
+ $('gasState').textContent=st.key==='deposit'&&sim.status==='RUNNING'?'RF ON · GAS ON':st.key==='purge'&&sim.status==='RUNNING'?'RF OFF · PURGE':'OFF';
+ [...$('timeline').children].forEach((d,i)=>d.className='time-item '+(i<sim.stageIndex?'done':i===sim.stageIndex&&sim.status!=='POWER OFF'?'active':''));
+ $('pauseSim').textContent=sim.status==='PAUSED'?'RESUME 继续':'PAUSE 暂停';const banner=$('simAlarmBanner');banner.hidden=!['ALARM','EMERGENCY'].includes(sim.status);banner.textContent=sim.status==='EMERGENCY'?'EMO DEMO · 红色警示与 HMI 联动。普通 STOP 不能代替急停；点击 RESET 恢复网页工艺。':sim.status==='ALARM'?'ALARM DEMO · 请查看 HMI 与红色灯说明；本页 RESET 仅复位教学状态。':'';
+}
+function drawTempChart(){
+ const c=$('tempChart'),x=c.getContext('2d'),w=c.width,h=c.height;x.clearRect(0,0,w,h);x.fillStyle='#0c2230';x.fillRect(0,0,w,h);
+ x.strokeStyle='#29495b';x.lineWidth=1;x.font='18px Segoe UI';x.fillStyle='#698a9b';
+ for(let i=0;i<=3;i++){const y=15+(h-35)*i/3;x.beginPath();x.moveTo(35,y);x.lineTo(w-10,y);x.stroke();x.fillText(String(Math.round(650*(1-i/3))),4,y+5)}
+ if(tempHistory.length<2){x.fillStyle='#6f91a2';x.fillText('TEMPERATURE HISTORY · DEMO',w/2-130,h/2);return}
+ const draw=(key,col)=>{x.strokeStyle=col;x.lineWidth=2.5;x.beginPath();tempHistory.forEach((p,i)=>{const px=35+(w-48)*i/(tempHistory.length-1),py=15+(h-35)*(1-p[key]/650);i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke()};draw('a','#62d4ef');draw('t','#e2b65a');
+}
+function resetSimulation(){
+ const preserveIO=io.progress>0||io.status!=='IDLE';sim.status='POWER OFF';sim.stageIndex=0;sim.stageTime=0;sim.elapsed=0;sim.temp=25;sim.target=25;if(!preserveIO){setTransferProgress(0);setBoatLift(0)}applyIOGeometry();tempHistory=[];sampleAcc=uiAcc=0;
+ for(const name of towerOrder){towerMaterials[name].emissiveIntensity=.02}updateSimUI();updateIOUI();drawTempChart();
+}
+function startSimulation(){
+ if(sim.status==='RUNNING')return;if(['ALARM','EMERGENCY'].includes(sim.status))return;
+ if(sim.status==='PAUSED'){sim.status='RUNNING'}else{resetSimulation();sim.status='RUNNING'}updateSimUI();
+}
+function pauseSimulation(){if(sim.status==='RUNNING')sim.status='PAUSED';else if(sim.status==='PAUSED')sim.status='RUNNING';updateSimUI()}
+function stopSimulation(){if(!['RUNNING','PAUSED'].includes(sim.status))return;sim.status='STOPPED';sim.target=25;transferWafer.visible=false;updateSimUI()}
+function alarmSimulation(){if(sim.status==='EMERGENCY')return;sim.status='ALARM';sim.target=25;transferWafer.visible=false;updateSimUI()}
+function emoSimulation(){sim.status='EMERGENCY';sim.target=25;transferWafer.visible=false;updateSimUI()}
+$('startSim').onclick=startSimulation;$('pauseSim').onclick=pauseSimulation;$('stopSim').onclick=stopSimulation;$('resetSim').onclick=resetSimulation;$('alarmSim').onclick=alarmSimulation;$('emoSim').onclick=emoSimulation;$('simSpeed').onchange=e=>sim.speed=Number(e.target.value);
+// 晶圆出入库独立时间轴：水平低位装舟完成后，整舟才垂直升炉。
+const ioStages=[
+ {key:'dock',en:'DOCK',zh:'FOUP 对接',short:'对接',duration:2,note:'FOUP 从外部载台向右侧 Load Port 对接；低位晶舟和炉管初始无晶圆。'},
+ {key:'lock',en:'LOCK',zh:'定位锁定',short:'锁定',duration:1.2,note:'两侧锁止块收拢，确认 FOUP 到位后才允许开门。'},
+ {key:'door',en:'INTERFACE OPEN',zh:'设备侧接口开启',short:'接口开启',duration:1.4,note:'FOUP 可见前门始终关闭；仅面向设备侧的接口门向上收拢，后壁通道门同步收拢，XYZ 机械手随后才能取片。'},
+ {key:'transfer',en:'HORIZONTAL BOAT LOAD',zh:'低位水平插片',short:'水平装舟',duration:20,note:'20 片逐片从 FOUP 顶槽取出，在 EFEM 内对准低位槽高，再沿 -Z 水平插入炉管正下方的低位晶舟；FOUP 同步减少。'},
+ {key:'retract',en:'ROBOT CLEAR',zh:'机械臂收回',short:'臂收回',duration:.8,note:'20 片全部进入低位晶舟后，机械臂退出装载区，通道门关闭；此阶段晶舟尚未升炉。'},
+ {key:'elevate',en:'BOAT ELEVATOR UP',zh:'整舟垂直升炉',short:'整舟升炉',duration:4,note:'升降机托着整个晶舟、20 片晶圆及底部炉门法兰沿 +Y 上升；法兰在 1.28 m 炉口处密封。'},
+ {key:'sealed',en:'PROCESS POSITION',zh:'炉口密封 / 工艺位',short:'工艺位',duration:1,note:'晶舟位于工艺管内部，底部法兰封闭炉口。出片先整舟下降，再逐片水平抽回 FOUP。'}
+];
+const ioBounds=[0];for(const s of ioStages)ioBounds.push(ioBounds.at(-1)+s.duration);const ioTotal=ioBounds.at(-1);
+const io={progress:0,status:'IDLE',direction:1,speed:1.25,uiAcc:0};
+const ioTimelineItems=ioStages.map((s,i)=>{const d=document.createElement('div');d.className='io-step';d.textContent=`${i+1} ${s.short}`;$('ioTimeline').appendChild(d);return d});
+const ioLockHomes=foupLocks.map(m=>m.position.clone());
+function ioLocation(p=io.progress){const t=THREE.MathUtils.clamp(p,0,1)*ioTotal;let index=ioStages.length-1;for(let i=0;i<ioStages.length;i++){if(t<ioBounds[i+1]-1e-7){index=i;break}}return{index,u:THREE.MathUtils.clamp((t-ioBounds[index])/ioStages[index].duration,0,1)}}
+function ioOwnsPhysical(){return io.progress>0||io.status!=='IDLE'||sim.status==='POWER OFF'}
+function transferredCount(p=transferProgress){const v=THREE.MathUtils.clamp(p,0,1);return v>=1?FOUP_SLOT_COUNT:v<=0?0:Math.min(FOUP_SLOT_COUNT,Math.floor(v*FOUP_SLOT_COUNT+1e-7))}
+function setTransferProgress(p){
+ transferProgress=THREE.MathUtils.clamp(p,0,1);const n=transferredCount();
+ foupWaferMeshes.forEach((m,i)=>m.visible=i<FOUP_SLOT_COUNT-n);waferMeshes.forEach((m,i)=>m.visible=i<n);sim.waferCount=n;
+}
+function setBoatLift(value){const lift=THREE.MathUtils.clamp(value,0,1);boatGroup.position.y=BOAT_LOW+BOAT_TRAVEL*lift}
+function boatPositionLabel(){const lift=(boatGroup.position.y-BOAT_LOW)/BOAT_TRAVEL;return lift<.02?'低位装载区':lift>.98?'工艺位 · 炉口密封':'整舟升降中'}
+function updateIOUI(){
+ const {index}=ioLocation(),st=ioStages[index],direction=io.direction>0?'LOAD 进片':'UNLOAD 出片',n=transferredCount(),foupNow=foupWaferMeshes.filter(m=>m.visible).length;
+ let prefix=io.status==='RUNNING'?direction:io.status==='PAUSED'?'HOLD 物流暂停':io.progress>=1?'SEALED 整舟已入炉':io.progress<=0?'READY 低位空舟':direction;
+ $('ioStageName').textContent=`${prefix} · ${st.en} · ${st.zh}`;$('ioStageDetail').textContent=st.note;
+ $('ioProgress').value=Math.round(io.progress*1000);$('ioProgressText').textContent=Math.round(io.progress*100)+'%';$('ioPause').textContent=io.status==='PAUSED'?'继续 RESUME':'暂停 PAUSE';
+ $('foupRemaining').textContent=`${foupNow} / ${FOUP_SLOT_COUNT} 片`;$('furnaceLoaded').textContent=`${n} / ${FOUP_SLOT_COUNT} 片`;$('inTransitCount').textContent=`${inTransitCount} 片`;$('transferProgressText').textContent=transferProgress.toFixed(3);$('waferCount').textContent=n;$('boatPosition').textContent=boatPositionLabel();
+ ioTimelineItems.forEach((d,i)=>d.className='io-step '+(i<index?'done':i===index&&(io.status!=='IDLE'||io.progress>0)?'active':''));
+}
+function startIO(direction){
+ if(io.status==='RUNNING'&&io.direction===direction)return;
+ io.direction=direction;if(direction>0&&io.progress>=1)io.progress=0;if(direction<0&&io.progress<=0)io.progress=1;io.status='RUNNING';applyIOGeometry();updateIOUI();
+}
+function pauseIO(){if(io.status==='RUNNING')io.status='PAUSED';else if(io.status==='PAUSED')io.status='RUNNING';else return;updateIOUI()}
+function stepIO(){
+ io.status='PAUSED';const epsilon=1e-5;
+ if(io.direction>0){const next=ioBounds.find(v=>v/ioTotal>io.progress+epsilon);io.progress=next===undefined?1:next/ioTotal}else{const previous=[...ioBounds].reverse().find(v=>v/ioTotal<io.progress-epsilon);io.progress=previous===undefined?0:previous/ioTotal}applyIOGeometry();updateIOUI();
+}
+$('ioLoad').onclick=()=>startIO(1);$('ioUnload').onclick=()=>startIO(-1);$('ioPause').onclick=pauseIO;$('ioStep').onclick=stepIO;
+$('ioProgress').addEventListener('input',e=>{io.progress=Number(e.target.value)/1000;io.status='PAUSED';applyIOGeometry();updateIOUI()});
+function advanceIO(delta){
+ if(io.status==='RUNNING'){io.progress=THREE.MathUtils.clamp(io.progress+delta*io.speed/ioTotal*io.direction,0,1);if(io.progress<=0||io.progress>=1)io.status='IDLE'}
+ io.uiAcc+=delta;if(io.uiAcc>=.08){io.uiAcc=0;updateIOUI()}
+}
+const ioPick=new THREE.Vector3(),ioChannel=new THREE.Vector3(),ioXAlign=new THREE.Vector3(),ioLevel=new THREE.Vector3(),ioBoat=new THREE.Vector3(),ioEffector=new THREE.Vector3(),ioWaferPosition=new THREE.Vector3(),ioPark=new THREE.Vector3();
+function smooth01(v){return v*v*(3-2*v)}
+function updateRobotPose(){
+ const railY=1.04*SCALE,railZ=.62*SCALE;
+ // 所有运动副只沿自身 XYZ 轴平移；方向四元数始终保持为单位值。
+ robotLinkA.position.set(ioEffector.x,railY,railZ);robotLinkA.scale.set(1,1,1);
+ robotYAxis.position.set(ioEffector.x,(railY+ioEffector.y)/2,railZ);robotYAxis.scale.set(1,Math.max(Math.abs(ioEffector.y-railY),.001),1);
+ robotYCarriage.position.set(ioEffector.x,ioEffector.y,railZ);robotYCarriage.scale.set(1,1,1);
+ robotLinkB.position.set(ioEffector.x,ioEffector.y,(railZ+ioEffector.z)/2);robotLinkB.scale.set(1,1,Math.max(Math.abs(ioEffector.z-railZ),.001));
+ for(const o of[robotLinkA,robotYAxis,robotYCarriage,robotLinkB,robotEffector])o.quaternion.identity();robotEffector.position.copy(ioEffector);
+}
+function updateTransferPath(){const path=[ioPick,ioChannel,ioXAlign,ioLevel,ioBoat];path.forEach((p,i)=>{ioPathPositions[i*3]=p.x;ioPathPositions[i*3+1]=p.y;ioPathPositions[i*3+2]=p.z});ioPathGeometry.attributes.position.needsUpdate=true;ioPathGeometry.computeBoundingSphere()}
+function applyHorizontalTransfer(p,active,showPath){
+ setTransferProgress(p);transferWafer.visible=false;inTransitCount=0;
+ const scaled=p*FOUP_SLOT_COUNT,completed=Math.min(transferredCount(p),FOUP_SLOT_COUNT-1),cycle=scaled-completed,sourceSlot=FOUP_SLOT_COUNT-1-completed,targetSlot=completed;
+ foupPickAnchor.position.y=FOUP_WAFER_Y0+sourceSlot*FOUP_WAFER_PITCH;foupPickAnchor.getWorldPosition(ioPick);modelRoot.worldToLocal(ioPick);
+ ioChannel.set(ioPick.x,ioPick.y,.62*SCALE);ioXAlign.set(0,ioPick.y,.62*SCALE);
+ const targetY=BOAT_LOW+BOAT_WAFER_Y0+targetSlot*BOAT_WAFER_PITCH;ioLevel.set(0,targetY,.62*SCALE);ioBoat.set(0,targetY,coreZ);
+ ioPark.set(ioChannel.x,ioPick.y+(completed>0?FOUP_WAFER_PITCH:0),ioChannel.z);ioEffector.copy(ioChannel);updateTransferPath();
+ // 每段只改变一个坐标：Y 对槽 → Z 取片 → Z 退回 → X 对准 → Y 降槽 → Z 插片；返回同理。
+ if(active&&p>0&&p<1){
+  if(cycle<.08)ioEffector.lerpVectors(ioPark,ioChannel,smooth01(cycle/.08));
+  else if(cycle<.23)ioEffector.lerpVectors(ioChannel,ioPick,smooth01((cycle-.08)/.15));
+  else if(cycle<.38)ioEffector.lerpVectors(ioPick,ioChannel,smooth01((cycle-.23)/.15));
+  else if(cycle<.50)ioEffector.lerpVectors(ioChannel,ioXAlign,smooth01((cycle-.38)/.12));
+  else if(cycle<.62)ioEffector.lerpVectors(ioXAlign,ioLevel,smooth01((cycle-.50)/.12));
+  else if(cycle<.82)ioEffector.lerpVectors(ioLevel,ioBoat,smooth01((cycle-.62)/.20));
+  else if(cycle<.85)ioEffector.copy(ioBoat);
+  else if(cycle<.92)ioEffector.lerpVectors(ioBoat,ioLevel,smooth01((cycle-.85)/.07));
+  else if(cycle<.97)ioEffector.lerpVectors(ioLevel,ioXAlign,smooth01((cycle-.92)/.05));
+  else ioEffector.lerpVectors(ioXAlign,ioChannel,smooth01((cycle-.97)/.03));
+  const carrying=cycle>=.23;transferWafer.visible=carrying;inTransitCount=carrying?1:0;
+  if(carrying){ioWaferPosition.copy(cycle<.85?ioEffector:ioBoat);ioWaferPosition.y+=.018*SCALE;transferWafer.position.copy(ioWaferPosition);foupWaferMeshes[sourceSlot].visible=false}
+ }
+ updateRobotPose();ioPathLine.visible=cutawayEnabled&&showPath;
+}
+function applyIOGeometry(){
+ const {index,u}=ioLocation(),owns=ioOwnsPhysical();let dock=index===0?smooth01(u):index>0?1:0,lock=index===1?smooth01(u):index>1?1:0,door=index===2?smooth01(u):index>2?1:0;
+ if(!owns&&sim.status!=='POWER OFF'&&sim.status!=='COMPLETE'){const ready=sim.stageIndex>=2;dock=lock=door=ready?1:0}
+ demoFoup.position.copy(demoFoupHome);demoFoup.position.z+=.48*SCALE*(1-dock);foupDoorPivot.rotation.y=0;
+ foupInnerDoor.scale.y=Math.max(.001,1-door);foupInnerDoor.position.y=1.23*SCALE-.16*SCALE*foupInnerDoor.scale.y;
+ foupLocks.forEach((m,i)=>{m.position.copy(ioLockHomes[i]);m.position.x+=(i===0?1:-1)*.022*SCALE*lock});foupLockMaterial.color.setHex(lock>.95?0x35c98a:0x34444d);foupLockMaterial.emissiveIntensity=lock>.95?1.1:0;
+ let innerOpen=index===2?smooth01(u):index===3?1:index===4?1-smooth01(u):0;if(!owns&&sim.status!=='POWER OFF')innerOpen=[2,3].includes(sim.stageIndex)?1:0;
+ innerTransferDoor.position.copy(innerTransferDoorHome);innerTransferDoor.scale.y=Math.max(.001,1-innerOpen);innerTransferDoor.position.y=1.36*SCALE-.17*SCALE*innerTransferDoor.scale.y;innerTransferSlot.position.copy(innerTransferSlotHome);innerTransferSlot.scale.y=Math.max(.001,1-innerOpen);innerTransferSlot.position.y=1.35*SCALE-.16*SCALE*innerTransferSlot.scale.y;
+ if(owns){
+  const p=index<3?0:index===3?u:1,lift=index<5?0:index===5?smooth01(u):1;setBoatLift(lift);applyHorizontalTransfer(p,index===3,io.progress>0||io.status!=='IDLE');elevatorPathLine.visible=cutawayEnabled&&index>=5;
+ }
+}
+document.querySelectorAll('[data-signal-info]').forEach(b=>b.addEventListener('click',()=>info('signal_'+b.dataset.signalInfo)));
+$('signalScenario').addEventListener('change',()=>updateSignalLights(performance.now()));$('signalMode').addEventListener('change',()=>updateSignalLights(performance.now()));
+function updateTransferAnimation(){
+ if(ioOwnsPhysical())return;
+ const st=stages[sim.stageIndex],q=Math.min(sim.stageTime/st.duration,1);let p=transferProgress,lift=(boatGroup.position.y-BOAT_LOW)/BOAT_TRAVEL,active=false,showPath=false;
+ if(sim.status==='POWER OFF'||st.key==='complete'){p=0;lift=0}else if(st.key==='power'||st.key==='check'||st.key==='load'){p=0;lift=0}else if(st.key==='transfer'){p=q;lift=0;active=true;showPath=true}else if(st.key==='boatLoad'){p=1;lift=q}else if(['ramp','deposit','purge'].includes(st.key)){p=1;lift=1}else if(st.key==='unload'){
+  if(q<.35){p=1;lift=1-smooth01(q/.35)}else{p=1-(q-.35)/.65;lift=0;active=true;showPath=true}
+ }
+ setBoatLift(lift);applyHorizontalTransfer(p,active&&['RUNNING','PAUSED'].includes(sim.status),showPath);elevatorPathLine.visible=cutawayEnabled&&['boatLoad','unload'].includes(st.key);
+}
+function updateThermalVisuals(){
+ const heat=THREE.MathUtils.clamp((sim.temp-25)/575,0,1),active=stages[sim.stageIndex].key==='deposit'&&sim.status==='RUNNING';
+ M.heater.emissive.setHex(0xff5a24);M.heater.emissiveIntensity=heat*.75;
+ rfMaterials.forEach((m,i)=>{m.emissive.setHex(0x35bfea);m.emissiveIntensity=active?1.0+.25*Math.sin(sim.elapsed*3+i):0});
+}
+const signalDefinitions={
+ off:{color:null,label:'OFF · 全部熄灭'},idle:{color:'green',label:'IDLE · 正常待机'},run:{color:'green',label:'RUN · 正常运行'},
+ maint:{color:'amber',label:'MAINT · 维护准备'},hold:{color:'amber',label:'HOLD · 暂停保持'},warning:{color:'amber',label:'WARNING · 非阻断预警'},
+ alarm:{color:'red',label:'ALARM · 异常联锁'},emo:{color:'red',label:'EMO · 急停警示'},
+ purge:{color:'blue',label:'PURGE · 腔体吹扫'},transfer:{color:'blue',label:'TRANSFER · 对接/传输'},comm:{color:'blue',label:'COMM · 通讯'}
+};
+function autoSignalScenario(){
+ if(sim.status==='EMERGENCY')return'emo';if(sim.status==='ALARM')return'alarm';
+ if(io.status==='RUNNING')return'transfer';if(io.status==='PAUSED')return'hold';
+ if(['PAUSED','STOPPED'].includes(sim.status))return'hold';
+ if(sim.status==='RUNNING'){const key=stages[sim.stageIndex].key;if(key==='purge')return'purge';if(['load','transfer','boatLoad','unload'].includes(key))return'transfer';return'run'}
+ if(sim.status==='COMPLETE')return'idle';return'off';
+}
+function updateSignalLights(now){
+ const automatic=$('signalScenario').value==='auto',scenario=automatic?autoSignalScenario():$('signalScenario').value,definition=signalDefinitions[scenario]||signalDefinitions.off;
+ const selectedMode=$('signalMode').value,mode=automatic&&['alarm','emo'].includes(scenario)?'flash':selectedMode,flashOn=Math.floor(now/420)%2===0;
+ for(const name of['green','amber','red','blue']){
+  const enabled=definition.color===name&&mode!=='off'&&(mode!=='flash'||flashOn),mat=signalMaterials[name];mat.color.setHex(enabled?signalColors[name]:signalDark[name]);mat.emissiveIntensity=enabled?2.2:.02;
+  const dot=$(name==='amber'?'amberDot':name==='green'?'greenDot':name==='red'?'redDot':'blueDot');dot.style.opacity=enabled?'1':'.12';
+ }
+ $('signalText').textContent=`${definition.label} · ${mode==='steady'?'常亮':mode==='flash'?'闪烁':'熄灭'}`;
+ const showEmo=sim.status==='EMERGENCY'||scenario==='emo',showAlarm=!showEmo&&(sim.status==='ALARM'||scenario==='alarm'),redActive=showEmo||showAlarm;
+ hmiAlertOverlays.forEach(o=>{o.alarm.visible=showAlarm;o.emo.visible=showEmo});hmiScreenMaterials.forEach(m=>{m.color.setHex(redActive?0xf2c7c9:0xeef4f1);m.emissive.setHex(redActive?0x8b111b:0x000000);m.emissiveIntensity=redActive?.38:0});
+ emoMaterials.forEach(m=>{m.emissive.setHex(0xe14b52);m.emissiveIntensity=redActive?(showEmo&&mode==='flash'?(flashOn?2.6:.35):1.35):0});
+}
+function advanceSimulation(delta){
+ const step=delta*sim.speed;
+ if(['STOPPED','ALARM','EMERGENCY','COMPLETE'].includes(sim.status)){sim.temp=THREE.MathUtils.lerp(sim.temp,25,1-Math.exp(-step*.08))}else if(sim.status==='RUNNING'){
+  sim.stageTime+=step;sim.elapsed+=step;const st=stages[sim.stageIndex];
+  if(st.key==='ramp')sim.target=600;else if(st.key==='deposit')sim.target=600;else if(st.key==='purge')sim.target=350;else if(st.key==='unload'||st.key==='complete')sim.target=25;else sim.target=25;
+  sim.temp=THREE.MathUtils.lerp(sim.temp,sim.target,1-Math.exp(-step*.22));
+  if(sim.stageTime>=st.duration){if(sim.stageIndex===stages.length-1){sim.status='COMPLETE';sim.target=25}else{sim.stageIndex++;sim.stageTime=0}}
+ }
+ sampleAcc+=delta;uiAcc+=delta;if(sampleAcc>=.15){sampleAcc=0;tempHistory.push({a:sim.temp,t:sim.target});if(tempHistory.length>240)tempHistory.shift();drawTempChart()}if(uiAcc>=.12){uiAcc=0;updateSimUI()}
+}
+const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.1);advanceSimulation(dt);advanceIO(dt);updateTransferAnimation();updateThermalVisuals();explode=THREE.MathUtils.lerp(explode,explodeTarget,1-Math.exp(-dt*6));for(const m of modules){const eased=explode*explode*(3-2*explode);m.g.position.copy(m.origin).addScaledVector(m.offset,eased)}applyIOGeometry();updateSignalLights(performance.now());if(cameraMove){const s=1-Math.exp(-dt*5.5);camera.position.lerp(cameraGoal,s);controls.target.lerp(targetGoal,s);if(camera.position.distanceTo(cameraGoal)<.008&&controls.target.distanceTo(targetGoal)<.005){camera.position.copy(cameraGoal);controls.target.copy(targetGoal);cameraMove=false}}controls.update();scene.updateMatrixWorld(true);if(selected&&INFO[selected]&&selected!=='overview'){const list=parts[selected]||[];if(list.length){const b=new THREE.Box3();for(const g of list)b.expandByObject(g);if(!b.isEmpty()){helper.box.copy(b);helper.visible=true}}else{const b=new THREE.Box3();modelRoot.traverse(o=>{if(o.isMesh&&o.userData.part===selected)b.expandByObject(o)});if(!b.isEmpty()){helper.box.copy(b);helper.visible=true}}}for(const l of labels){
+ l.a.getWorldPosition(l.p);l.p.project(camera);
+ const frontIds=['hmi','foup','statusLights','tower','mainFurnace'];
+ const backIds=['furnaceExhaust','gasInlet','pcwPump','gasUnitExhaust','mainPower'];
+ let region=true;
+ if(frontIds.includes(l.id))region=camera.position.z>.30&&camera.position.y>0;
+ if(backIds.includes(l.id))region=camera.position.z<-.30&&camera.position.y>0;
+ if(l.id==='roof')region=camera.position.y>2.55;
+ if(['processTube','transferRobot','boatElevator'].includes(l.id))region=cutawayEnabled&&camera.position.y>0;
+ if(camera.position.y<0)region=false;
+ const show=labelsOn&&region&&l.p.z>-1&&l.p.z<1&&Math.abs(l.p.x)<1.05&&Math.abs(l.p.y)<1.05;
+ l.el.style.display=show?'block':'none';if(show){l.el.style.left=(l.p.x*.5+.5)*innerWidth+'px';l.el.style.top=(-l.p.y*.5+.5)*innerHeight+'px'}
+}renderer.render(scene,camera)}
+showPanel(null);info('overview');resetSimulation();updateIOUI();applyIOGeometry();updateSignalLights(performance.now());animate();setTimeout(()=>{document.getElementById('loading').classList.add('done');setTimeout(()=>document.getElementById('loading').hidden=true,350)},300);
+</script>
+</body>
+</html>
